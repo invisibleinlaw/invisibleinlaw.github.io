@@ -1,0 +1,2288 @@
+{
+ "meta": {
+  "checked": "2026-12-02",
+  "baseline": "UNHCR & UN Women, Background Note 2026 (information as of March 2026)",
+  "count": 24,
+  "version": "0.8"
+ },
+ "sources": {
+  "unhcr26": {
+   "t": "UNHCR & UN Women, Background Note on Gender Equality, Nationality Laws and Statelessness 2026",
+   "d": "2026-03-06",
+   "u": "https://www.refworld.org/node/151373"
+  },
+  "gcenr": {
+   "t": "Global Campaign for Equal Nationality Rights, home and news",
+   "d": "2026-10",
+   "u": "https://equalnationalityrights.org/"
+  },
+  "gcenrMena": {
+   "t": "GCENR, Middle East & North Africa overview",
+   "d": "2026",
+   "u": "https://www.equalnationalityrights.org/middle-east-north-africa/"
+  },
+  "summit23": {
+   "t": "UN Women, Geneva summit on gender equality in nationality laws",
+   "d": "2023-06-13",
+   "u": "https://www.unwomen.org/en/news-stories/press-release/2023/06/press-release-geneva-summit-garners-action-to-tackle-gender-discriminatory-nationality-laws"
+  },
+  "bhLetter": {
+   "t": "GCENR, Joint letter to the King of Bahrain (34 organisations)",
+   "d": "2026-06-08",
+   "u": "https://www.equalnationalityrights.org/joint-letter-to-the-king-of-bahrain-protect-the-nationality-of-bahraini-children-and-the-nationality-rights-of-bahraini-mothers/"
+  },
+  "omOp": {
+   "t": "GCENR, Omani citizenship law: the rights of children of Omani women (opinion)",
+   "d": "2026-10",
+   "u": "https://www.equalnationalityrights.org/omani-citizenship-law-the-rights-of-children-of-omani-women-opinion-by-habiba-al-hinai/"
+  },
+  "syEnab": {
+   "t": "Enab Baladi, Syrian minister: proposal would let mothers pass on citizenship",
+   "d": "2026-11-04",
+   "u": "https://english.enabbaladi.net/archives/2026/11/syrian-minister-proposal-would-let-mothers-pass-on-citizenship/"
+  },
+  "syUNW": {
+   "t": "UN Women Arab States, NCTJ, UN Women and Hawiati discuss equal nationality rights in Syria",
+   "d": "2026-03-30",
+   "u": "https://arabstates.unwomen.org/en/stories/news/2026/03/national-commission-for-transitional-justice-un-women-and-hawiati-lead-discussions-on-womens-equal-nationality-rights-in-syria"
+  },
+  "sySTJ": {
+   "t": "Syrians for Truth and Justice, Amending the Syrian Nationality Law",
+   "d": "2026-09",
+   "u": "https://stj-sy.org/wp-content/uploads/2026/09/Amending-the-Syrian-Nationality-Law-A-Constitutional-Entitlement-and-a-National-Interest.pdf"
+  },
+  "myStar": {
+   "t": "The Star, Govt urged to end citizenship limbo for overseas-born children",
+   "d": "2026-11-17",
+   "u": "https://www.thestar.com.my/news/nation/2026/11/17/govt-urged-to-end-citizenship-limbo-for-overseas-born-children"
+  },
+  "myBernama": {
+   "t": "Bernama, Home Ministry awaits effective date of citizenship amendments",
+   "d": "2026-10-29",
+   "u": "https://bernama.com/en/news.php?id=2627185"
+  },
+  "myCase": {
+   "t": "Melbourne Statelessness Centre, Suriani Kempe & Ors v Kerajaan Malaysia (case note)",
+   "d": "2021",
+   "u": "https://law.unimelb.edu.au/centres/statelessness/engage/caselaw-database/cases/suriani-kempe-president-and-office-bearer-of-persatuan-kebajikan-sokongan-keluarga-selangor-and-kuala-lumpur-family-frontiers-and-ors-v-kerajaan-malaysia-and-ors"
+  },
+  "myFF": {
+   "t": "Malay Mail, Family Frontiers hails amendment, urges solution for aged-out adult children",
+   "d": "2026-01-16",
+   "u": "https://www.malaymail.com/news/malaysia/2026/01/16/family-frontiers-hails-citizenship-amendment-but-urges-solution-for-aged-out-adult-children/205601"
+  },
+  "lbUNW": {
+   "t": "UN Women Arab States, Men and women campaign together for nationality rights in Lebanon",
+   "d": "2019-03",
+   "u": "https://arabstates.unwomen.org/en/news/stories/2019/3/nationality-rights-in-lebanon"
+  },
+  "lbUPR": {
+   "t": "Joint UPR submission on Lebanon (CRTD.A, Nationality Campaign, ISI, GCENR, Equality Now and others)",
+   "d": "2021",
+   "u": "https://upr-info.org/sites/default/files/documents/2021-08/js18_upr37_lbn_e_main.pdf"
+  },
+  "joACOR": {
+   "t": "ACOR Jordan, Patriots without Passports",
+   "d": "2018-01-18",
+   "u": "https://acorjordan.org/2018/01/18/patriots-without-passports/"
+  },
+  "npUNHCR": {
+   "t": "UNHCR, A mother's struggle helps drive a national movement for legal identity in Nepal",
+   "d": "",
+   "u": "https://www.unhcr.org/news/stories/mother-s-struggle-helps-drive-national-movement-legal-identity-nepal"
+  },
+  "npNeha": {
+   "t": "UNHCR, For stateless people, there is no alternative to winning this fight (Neha Gurung)",
+   "d": "",
+   "u": "https://www.unhcr.org/node/26653"
+  },
+  "mgWRC": {
+   "t": "Women's Refugee Commission / GCENR, Madagascar reforms its nationality law",
+   "d": "2017-01",
+   "u": "https://www.womensrefugeecommission.org/press-releases/madagascar-reforms-its-nationality-law-guaranteeing-mothers-independent-right-to-confer-nationality-on-children/"
+  },
+  "lrUNHCR": {
+   "t": "UNHCR, UNHCR applauds Liberia for removing gender discrimination from its nationality law",
+   "d": "2022-08",
+   "u": "https://www.unhcr.org/node/21028"
+  },
+  "lrFPA": {
+   "t": "FrontPage Africa, Mother's citizenship, a child's identity",
+   "d": "2026-05",
+   "u": "https://frontpageafricaonline.com/mothers-citizenship-a-childs-identity-liberias-long-journey-towards-mothers-justice/"
+  },
+  "maFH": {
+   "t": "Freedom House via Refworld, Women's Rights in the Middle East and North Africa 2010: Morocco",
+   "d": "2010",
+   "u": "https://www.refworld.org/docid/4b990120c.html"
+  },
+  "maVE": {
+   "t": "La Vie éco, memorandum of 33 associations on the nationality code",
+   "d": "2006",
+   "u": "https://www.lavieeco.com/?p=17456"
+  },
+  "egFMR": {
+   "t": "Forced Migration Review, on Egypt's 2004 reform",
+   "d": "",
+   "u": "https://www.fmreview.org/?p=41527"
+  },
+  "egHRW": {
+   "t": "Human Rights Watch, Egypt: activist stripped of citizenship",
+   "d": "2021-02-11",
+   "u": "https://www.hrw.org/news/2021/02/11/egypt-activist-stripped-citizenship"
+  },
+  "keFIDA": {
+   "t": "Feminist Africa, The Kenyan constitutional reform process: FIDA Kenya (Grace Maingi)",
+   "d": "",
+   "u": "https://feministafrica.net/wp-content/uploads/2019/10/fa_15_case_study_grace_maingi.pdf"
+  },
+  "idJP": {
+   "t": "The Jakarta Post, Transnational activism among women in mixed marriages",
+   "d": "2010-03-07",
+   "u": "https://www.thejakartapost.com/news/2010/03/07/transnational-activism-among-women-mixed-marriages"
+  },
+  "snAN": {
+   "t": "Africanews, Senegal leads way on women legislators",
+   "d": "2022-09-11",
+   "u": "https://www.africanews.com/2022/09/11/senegal-leads-way-on-women-legislators-but-challenges-ahead//"
+  },
+  "snUPR": {
+   "t": "Senegal national report to the UPR (Act No. 2013-05)",
+   "d": "2013",
+   "u": "https://digitallibrary.un.org/record/755706/files/A_HRC_WG.6_17_SEN_1-EN.pdf"
+  },
+  "bsPC": {
+   "t": "Privy Council, Attorney General v Rolle and others [2023] UKPC 13",
+   "d": "2023-05-04",
+   "u": "https://caselaw.nationalarchives.gov.uk/ukpc/2023/13?court=ukpc"
+  },
+  "bsTrib": {
+   "t": "The Tribune (Nassau), Privy Council upholds ruling on birthright",
+   "d": "2023-05",
+   "u": "https://www.tribune242.com/comments/cr/124/110965"
+  },
+  "szCRA": {
+   "t": "Citizenship Rights in Africa Initiative, Eswatini: Govt challenged over right to pass citizenship by birth",
+   "d": "2023-05-26",
+   "u": "https://citizenshiprightsafrica.org/en/eswatini-govt-challenged-over-right-to-pass-citizenship-by-birth/"
+  },
+  "irHRW": {
+   "t": "Human Rights Watch, Reforms will grant nationality to children of Iranian women",
+   "d": "2019-10-03",
+   "u": "https://www.hrw.org/news/2019/10/03/reforms-will-grant-nationality-children-iranian-women"
+  },
+  "irUNHCR": {
+   "t": "UNHCR, 75,000 children in Iran to gain nationality under new law",
+   "d": "",
+   "u": "https://www.unhcr.org/us/node/20348"
+  },
+  "pkGCENR": {
+   "t": "GCENR, Pakistan affirms the retroactive right of women to confer nationality",
+   "d": "2026-04-15",
+   "u": "https://www.equalnationalityrights.org/261185-2/"
+  },
+  "bwDow": {
+   "t": "Attorney General of Botswana v. Unity Dow (overview)",
+   "d": "1992",
+   "u": "https://en.wikipedia.org/wiki/Attorney_General_of_Botswana_v._Unity_Dow"
+  },
+  "unhcrInfo": {
+   "t": "UNHCR, Good practices: law reform in Algeria, Morocco and Senegal (information note)",
+   "d": "2014",
+   "u": "https://www.unhcr.org/uk/sites/uk/files/legacy-pdf/531a001c9.pdf"
+  },
+  "melb": {
+   "t": "Peter McMullin Centre on Statelessness, Gender discriminatory nationality laws factsheet",
+   "d": "2026-01",
+   "u": "https://law.unimelb.edu.au/centres/statelessness/education/factsheet/gender-discriminatory-nationality-laws"
+  },
+  "joHRW": {
+   "t": "Human Rights Watch, I Just Want Him to Live Like Other Jordanians",
+   "d": "2018-04-24",
+   "u": "https://www.hrw.org/report/2018/04/24/i-just-want-him-live-other-jordanians/treatment-non-citizen-children-jordanian"
+  },
+  "dzLaw": {
+   "t": "Algeria: Nationality Code as amended by Ordinance 05-01 (Refworld)",
+   "d": "2005-02-27",
+   "u": "https://www.refworld.org/node/121663"
+  },
+  "tcCEDAW": {
+   "t": "UN Treaty Collection, CEDAW status and reservations (MTDSG IV-8)",
+   "d": "",
+   "u": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20IV/IV-8.en.pdf"
+  },
+  "w54": {
+   "t": "1954 Convention relating to the Status of Stateless Persons, list of parties",
+   "d": "2024",
+   "u": "https://en.wikipedia.org/wiki/Convention_Relating_to_the_Status_of_Stateless_Persons"
+  },
+  "w61": {
+   "t": "1961 Convention on the Reduction of Statelessness, list of parties",
+   "d": "2025-01",
+   "u": "https://en.wikipedia.org/wiki/Convention_on_the_Reduction_of_Statelessness"
+  },
+  "joAB": {
+   "t": "Al Bawaba, government grants privileges to children of Jordanian women (Interior Ministry figures)",
+   "d": "2014-11-10",
+   "u": "https://www.albawaba.com/index%2ephp/editorchoice/kids-jordanian-baby-mamas-now-get-extra-government-perks-620613"
+  },
+  "joHRWqa": {
+   "t": "Human Rights Watch, Q&A: status of non-citizen children of Jordanian mothers",
+   "d": "2018-05-01",
+   "u": "https://www.hrw.org/news/2018/05/01/qa-status-non-citizen-children-jordanian-mothers"
+  },
+  "myInq": {
+   "t": "Inquirer (AFP), Malaysian mothers hail win for equality in citizenship case",
+   "d": "2021-09-09",
+   "u": "https://newsinfo.inquirer.net/?p=1485766"
+  },
+  "npCtx": {
+   "t": "Context, Stateless people shut out of jobs (FWLD estimate)",
+   "d": "",
+   "u": "https://www.context.news/?p=96261"
+  },
+  "irAP": {
+   "t": "AP via The Sentinel-Record, Law grants kids of Iranian mothers citizenship",
+   "d": "2020-12-27",
+   "u": "https://www.pressreader.com/usa/the-sentinel-record/20201227/282084869416106"
+  },
+  "unQat22": {
+   "t": "UN Geneva, Human Rights Committee review of Qatar",
+   "d": "2022-03",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2022/03/dialogue-qatar-experts-human-rights-committee-commend"
+  },
+  "unQat25": {
+   "t": "UN Geneva, Committee on the Rights of the Child review of Qatar",
+   "d": "2025-05",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2025/05/examen-du-qatar-au-crc-lengagement-du-pays-envers-les-droits-de"
+  },
+  "unKwt24": {
+   "t": "UN Geneva, CEDAW review of Kuwait",
+   "d": "2024-05",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2024/05/experts-committee-elimination-discrimination-against-women-0"
+  },
+  "unLbn22": {
+   "t": "UN Geneva, CEDAW review of Lebanon",
+   "d": "2022-02-18",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2022/02/les-expertes-du-cedaw-se-penchent-sur-les-consequences-de"
+  },
+  "unBhr23": {
+   "t": "UN Geneva, CEDAW review of Bahrain",
+   "d": "2023-02-14",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2023/02/experts-committee-elimination-discrimination-against-women-1"
+  },
+  "unJor12": {
+   "t": "UN Geneva, CEDAW concludes 51st session (Jordan)",
+   "d": "2012-03",
+   "u": "https://www.ungeneva.org/en/news-media/press-release/2012/03/committee-elimination-discrimination-against-women-concludes-fifty"
+  },
+  "unJor23": {
+   "t": "UN Geneva, Committee on the Rights of the Child review of Jordan",
+   "d": "2023-05",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2023/05/experts-committee-rights-child-praise-jordan-adopting"
+  },
+  "unSyr22": {
+   "t": "UN Geneva, Committee on Migrant Workers review of Syria",
+   "d": "2022-09",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2022/09/syrie-le-comite-des-travailleurs-migrants-reconnait-des"
+  },
+  "unSyr24": {
+   "t": "UN Geneva, Human Rights Committee review of Syria",
+   "d": "2024-07",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2024/07/examen-de-la-syrie-devant-le-comite-des-droits-de-lhomme-les"
+  },
+  "unSau24": {
+   "t": "UN Geneva, CEDAW review of Saudi Arabia",
+   "d": "2024-10",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2024/10/experts-committee-elimination-discrimination-against-women"
+  },
+  "unSau24b": {
+   "t": "UN Geneva, CERD review of Saudi Arabia",
+   "d": "2024-11",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2024/11/examen-de-larabie-saoudite-au-cerd-la-situation-des-non-citoyens"
+  },
+  "unAre22": {
+   "t": "UN Geneva, CEDAW review of the United Arab Emirates",
+   "d": "2022-06",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2022/06/tout-en-saluant-les-progres-realises-par-les-emirats-arabes-unis"
+  },
+  "unOmn23": {
+   "t": "UN Geneva, Committee on the Rights of the Child review of Oman",
+   "d": "2023-01",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2023/01/experts-committee-rights-child-praise-oman-planned-reforms-omani"
+  },
+  "unOmn24": {
+   "t": "UN Geneva, CEDAW review of Oman",
+   "d": "2024-02-07",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2024/02/experts-committee-elimination-discrimination-against-women"
+  },
+  "unTgo26": {
+   "t": "UN Geneva, civil society briefing to CEDAW on Paraguay, Togo and Angola",
+   "d": "2026-10-12",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/10/civil-society-organizations-brief-committee-elimination-0"
+  },
+  "unBdi25": {
+   "t": "UN Geneva, CERD review of Burundi",
+   "d": "2025-11",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2025/11/examen-du-burundi-au-cerd-une-evolution-positive-est-relevee"
+  },
+  "unNpl25": {
+   "t": "UN Geneva, CEDAW review of Nepal",
+   "d": "2025-02-05",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2025/02/examen-du-nepal-au-cedaw-en-depit-de-progres-en-matiere-de-sante"
+  },
+  "unBhs18": {
+   "t": "UN Geneva, civil society briefing to CEDAW on Nepal, Congo, Bahamas and Samoa",
+   "d": "2018-10-22",
+   "u": "https://www.ungeneva.org/en/news-media/press/taxonomy/term/175/42577/cedaw-discusses-situation-women-nepal-republic-congo"
+  },
+  "unBrb18": {
+   "t": "GCENR & ISI, UPR submission on Barbados (responses to 2018 recommendations)",
+   "d": "2023-10",
+   "u": "https://www.equalnationalityrights.org/wp-content/uploads/2023/10/ISI-UPR-Submission-Barbados.pdf"
+  },
+  "unKir22": {
+   "t": "UN Geneva, Committee on the Rights of the Child review of Kiribati",
+   "d": "2022-05",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2022/05/examen-de-kiribati-devant-le-comite-des-droits-de-lenfant-des"
+  },
+  "unIrq24": {
+   "t": "UN Geneva, CERD review of Iraq",
+   "d": "2024-08",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2024/08/experts-committee-elimination-racial-discrimination-commend-1"
+  },
+  "unMrt23": {
+   "t": "UN Geneva, CEDAW review of Mauritania",
+   "d": "2023-02-15",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2023/02/experts-committee-elimination-discrimination-against-women-2"
+  },
+  "unMys24": {
+   "t": "UN Geneva, CEDAW review of Malaysia",
+   "d": "2024-05-22",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2024/05/examen-de-la-malaisie-devant-le-cedaw-tout-en-saluant-des"
+  },
+  "unMys26": {
+   "t": "UN Geneva, Committee on the Rights of the Child review of Malaysia",
+   "d": "2026-01",
+   "u": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/01/examen-de-la-malaisie-au-comite-des-droits-de-lenfant-ladoption"
+  }
+ },
+ "countries": [
+  {
+   "id": "634",
+   "slug": "qatar",
+   "name": {
+    "en": "Qatar",
+    "fr": "Qatar"
+   },
+   "status": "t1",
+   "law": "Law No. 38 of 2005 on the Acquisition of Qatari Nationality, arts. 1(4), 2",
+   "rule": {
+    "en": "Qatari mothers cannot confer nationality on their children, without exception, even if the child would be stateless. Children of Qatari mothers get priority for naturalisation, but only after more than 25 years in Qatar, and how this works in practice is unclear.",
+    "fr": "Les mères qatariennes ne peuvent transmettre leur nationalité à leurs enfants, sans exception, même si l'enfant devient apatride. Les enfants de Qatariennes sont prioritaires pour la naturalisation, mais seulement après plus de 25 ans au Qatar, et l'application pratique reste floue."
+   },
+   "risk": {
+    "en": "Any child whose father is stateless, unknown or cannot pass on his nationality has no route through the mother.",
+    "fr": "Tout enfant dont le père est apatride, inconnu ou ne peut transmettre sa nationalité n'a aucune voie par la mère."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26",
+    "gcenrMena",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "res",
+    "s54": false,
+    "s61": false
+   },
+   "iso": [
+    "QA",
+    "QAT"
+   ],
+   "un": [
+    {
+     "y": "2022",
+     "b": "CCPR",
+     "s": "unQat22",
+     "t": {
+      "en": "An expert noted that Qatari women cannot pass nationality to their children or foreign spouses, and asked about plans to change this. The delegation said children of Qatari mothers can obtain permanent residency.",
+      "fr": "Un expert a relevé que les Qataries ne peuvent pas transmettre leur nationalité à leurs enfants ni à leur conjoint étranger, et a demandé si une réforme était prévue. La délégation a répondu que les enfants de mères qataries peuvent obtenir la résidence permanente."
+     }
+    },
+    {
+     "y": "2025",
+     "b": "CRC",
+     "s": "unQat25",
+     "t": {
+      "en": "An expert said that, despite recommendations from several UN human rights bodies, Qatari women married to foreigners still cannot pass nationality to their children.",
+      "fr": "Une experte a constaté que, malgré les recommandations de plusieurs organes de l'ONU, les Qataries mariées à un étranger ne peuvent toujours pas transmettre leur nationalité à leurs enfants."
+     }
+    }
+   ]
+  },
+  {
+   "id": "706",
+   "slug": "somalia",
+   "name": {
+    "en": "Somalia",
+    "fr": "Somalie"
+   },
+   "status": "t1",
+   "law": "Law No. 28 of 1962, art. 4",
+   "rule": {
+    "en": "Somali mothers cannot confer nationality on their children under any circumstances.",
+    "fr": "Les mères somaliennes ne peuvent en aucun cas transmettre leur nationalité à leurs enfants."
+   },
+   "risk": {
+    "en": "No safeguard exists in law when the father is stateless, unknown or absent, which matters in a context of long displacement.",
+    "fr": "La loi ne prévoit aucune garantie si le père est apatride, inconnu ou absent, ce qui pèse dans un contexte de déplacement prolongé."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "none",
+    "s54": false,
+    "s61": false
+   },
+   "iso": [
+    "SO",
+    "SOM"
+   ],
+   "un": []
+  },
+  {
+   "id": "414",
+   "slug": "kuwait",
+   "name": {
+    "en": "Kuwait",
+    "fr": "Koweït"
+   },
+   "status": "t1",
+   "law": "Nationality Law 1959 (last amended 1987), arts. 2, 3; Decree 116/2024, art. 3",
+   "rule": {
+    "en": "A Kuwaiti mother cannot automatically confer nationality in any situation. A discretionary grant is possible only when the father is unknown or paternity is not established, and only after the child reaches majority.",
+    "fr": "Une mère koweïtienne ne peut transmettre automatiquement sa nationalité dans aucun cas. Un octroi discrétionnaire n'est possible que si le père est inconnu ou la filiation non établie, et seulement à la majorité de l'enfant."
+   },
+   "risk": {
+    "en": "Children of Kuwaiti mothers and stateless fathers have no automatic route to nationality.",
+    "fr": "Les enfants de mères koweïtiennes et de pères apatrides n'ont aucune voie automatique vers la nationalité."
+   },
+   "reform": {
+    "en": "A 2024 decree amended the law; mothers still cannot confer nationality automatically.",
+    "fr": "Un décret de 2024 a modifié la loi ; les mères ne peuvent toujours pas transmettre automatiquement leur nationalité."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26",
+    "gcenrMena",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "res",
+    "s54": false,
+    "s61": false
+   },
+   "iso": [
+    "KW",
+    "KWT"
+   ],
+   "un": [
+    {
+     "y": "2024",
+     "b": "CEDAW",
+     "s": "unKwt24",
+     "t": {
+      "en": "Experts raised the Nationality Law. The delegation replied that Kuwaiti nationality passes from fathers, and that children of Kuwaiti women and foreign fathers keep their father's nationality.",
+      "fr": "Les expertes ont soulevé la loi sur la nationalité. La délégation a répondu que la nationalité koweïtienne se transmet par le père et que les enfants de Koweïtiennes et de pères étrangers gardent la nationalité de leur père."
+     }
+    }
+   ]
+  },
+  {
+   "id": "422",
+   "slug": "lebanon",
+   "name": {
+    "en": "Lebanon",
+    "fr": "Liban"
+   },
+   "status": "t1",
+   "law": "Decree No. 15 of 1925 (as amended), art. 1; Law of 1960, art. 2",
+   "mk": [
+    35.86,
+    33.87
+   ],
+   "rule": {
+    "en": "A Lebanese mother can confer nationality only on a child born out of wedlock, and only if she is the first to legally recognise the child.",
+    "fr": "Une mère libanaise ne peut transmettre sa nationalité qu'à un enfant né hors mariage, et seulement si elle est la première à le reconnaître légalement."
+   },
+   "risk": {
+    "en": "Children of Lebanese mothers married to stateless or refugee fathers, including Palestinian and Syrian refugees, can be left with no nationality.",
+    "fr": "Les enfants de mères libanaises mariées à des pères apatrides ou réfugiés, notamment palestiniens ou syriens, peuvent rester sans nationalité."
+   },
+   "actors": [
+    {
+     "n": "My Nationality is a Right for Me and My Family",
+     "r": {
+      "en": "Campaign started in the early 2000s by CRTD.A in Beirut, built with affected women; it spread to other Arab countries and was still running campaigns in 2021.",
+      "fr": "Campagne lancée au début des années 2000 par le CRTD.A à Beyrouth avec des femmes concernées ; elle s'est étendue à d'autres pays arabes et menait encore des actions en 2021."
+     },
+     "s": "lbUNW"
+    },
+    {
+     "n": "CRTD.A, Salam DHR, ISI, GCENR, Equality Now",
+     "r": {
+      "en": "Joint submission to the UN Universal Periodic Review (2021) asking for equal conferral.",
+      "fr": "Contribution conjointe à l'Examen périodique universel (2021) demandant l'égalité de transmission."
+     },
+     "s": "lbUPR"
+    }
+   ],
+   "src": [
+    "unhcr26",
+    "lbUNW",
+    "lbUPR",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "res",
+    "s54": false,
+    "s61": false
+   },
+   "iso": [
+    "LB",
+    "LBN"
+   ],
+   "un": [
+    {
+     "y": "2022",
+     "b": "CEDAW",
+     "s": "unLbn22",
+     "t": {
+      "en": "An expert said that Lebanese women's inability to pass on their nationality harms their children's rights. The delegation said a draft bill to allow it was being prepared.",
+      "fr": "Une experte a souligné que l'impossibilité pour les Libanaises de transmettre leur nationalité porte atteinte aux droits de leurs enfants. La délégation a indiqué qu'un projet de loi en ce sens était en préparation."
+     }
+    }
+   ]
+  },
+  {
+   "id": "434",
+   "slug": "libya",
+   "name": {
+    "en": "Libya",
+    "fr": "Libye"
+   },
+   "status": "t1",
+   "law": "Law No. 24 of 2010 on Libyan Nationality, arts. 3, 11",
+   "rule": {
+    "en": "A Libyan mother can confer nationality only in limited circumstances. A child born in Libya to a Libyan mother and an unknown, stateless or unidentified-nationality father may receive it at the state's discretion; how far this works in practice is unclear.",
+    "fr": "Une mère libyenne ne peut transmettre sa nationalité que dans des cas limités. Un enfant né en Libye d'une Libyenne et d'un père inconnu, apatride ou de nationalité non identifiée peut la recevoir à titre discrétionnaire ; l'application pratique reste incertaine."
+   },
+   "risk": {
+    "en": "Weak, discretionary safeguards; displacement makes a father's status hard to prove.",
+    "fr": "Garanties faibles et discrétionnaires ; le déplacement rend difficile la preuve du statut du père."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "party",
+    "s54": true,
+    "s61": true
+   },
+   "iso": [
+    "LY",
+    "LBY"
+   ],
+   "un": []
+  },
+  {
+   "id": "048",
+   "slug": "bahrain",
+   "name": {
+    "en": "Bahrain",
+    "fr": "Bahreïn"
+   },
+   "status": "t2",
+   "law": "Citizenship Act 1963 (last amended 1981), art. 4",
+   "mk": [
+    50.55,
+    26.07
+   ],
+   "rule": {
+    "en": "Bahraini mothers can confer nationality, on children born in Bahrain or abroad, only if the father is unknown.",
+    "fr": "Les mères bahreïnies ne transmettent leur nationalité, aux enfants nés à Bahreïn ou à l'étranger, que si le père est inconnu."
+   },
+   "risk": {
+    "en": "When a father loses his nationality, his children can lose theirs too. After 69 people were stripped of nationality on 27 April 2026, reports cited children aged about 3 months to 14 years losing nationality although their mothers remain Bahraini.",
+    "fr": "Quand un père perd sa nationalité, ses enfants peuvent la perdre aussi. Après la déchéance de 69 personnes le 27 avril 2026, des enfants de 3 mois à 14 ans environ auraient perdu leur nationalité alors que leur mère reste bahreïnie."
+   },
+   "actors": [
+    {
+     "n": {
+      "en": "34 organisations, incl. Bahrain Forum for Human Rights, Salam DHR, Al Rawnaq",
+      "fr": "34 organisations, dont Bahrain Forum for Human Rights, Salam DHR, Al Rawnaq"
+     },
+     "r": {
+      "en": "Joint letter to the King (8 June 2026) asking to protect children's nationality and mothers' right to confer it.",
+      "fr": "Lettre conjointe au Roi (8 juin 2026) demandant de protéger la nationalité des enfants et le droit des mères de la transmettre."
+     },
+     "s": "bhLetter"
+    }
+   ],
+   "src": [
+    "unhcr26",
+    "bhLetter",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-06",
+   "ob": {
+    "cedaw": "res",
+    "s54": false,
+    "s61": false
+   },
+   "scale": {
+    "en": "69 people were stripped of nationality on 27 April 2026. Reports cited children of those affected losing nationality as a result.",
+    "fr": "69 personnes ont été déchues de leur nationalité le 27 avril 2026. Des enfants de ces personnes l'auraient perdue en conséquence."
+   },
+   "iso": [
+    "BH",
+    "BHR"
+   ],
+   "un": [
+    {
+     "y": "2023",
+     "b": "CEDAW",
+     "s": "unBhr23",
+     "t": {
+      "en": "An expert called the Citizenship Act concerning because it discriminates against Bahraini women's right to pass nationality to their children.",
+      "fr": "Une experte a jugé préoccupante la loi sur la citoyenneté, qui restreint de manière discriminatoire le droit des Bahreïniennes de transmettre leur nationalité à leurs enfants."
+     }
+    }
+   ]
+  },
+  {
+   "id": "400",
+   "slug": "jordan",
+   "name": {
+    "en": "Jordan",
+    "fr": "Jordanie"
+   },
+   "status": "t2",
+   "law": "Nationality Law 1954 (last amended 2023), arts. 3, 9",
+   "rule": {
+    "en": "A Jordanian mother can confer nationality only on a child born in Jordan whose father is of unknown nationality, stateless, or has not established filiation. In practice this may rarely apply.",
+    "fr": "Une mère jordanienne ne transmet sa nationalité qu'à un enfant né en Jordanie dont le père est de nationalité inconnue, apatride ou n'a pas établi la filiation. En pratique, cela s'applique peut-être rarement."
+   },
+   "risk": {
+    "en": "Children of Jordanian mothers and foreign fathers, most often Palestinian, fall outside the safeguard. A 2014 cabinet decision eased access to some services (education, health care, work), but not nationality.",
+    "fr": "Les enfants de Jordaniennes et de pères étrangers, le plus souvent palestiniens, échappent à la garantie. Une décision de 2014 a facilité l'accès à certains services (éducation, santé, emploi), mais pas la nationalité."
+   },
+   "actors": [
+    {
+     "n": {
+      "en": "\"My mother is Jordanian and her nationality is my right\"",
+      "fr": "« Ma mère est jordanienne et sa nationalité est mon droit »"
+     },
+     "r": {
+      "en": "Founded in the late 2000s by Nimat Habashneh, a Jordanian mother; staged more than 75 sit-ins and continued after her death in 2015.",
+      "fr": "Fondée à la fin des années 2000 par Nimat Habashneh, mère jordanienne ; plus de 75 sit-in, poursuivie après son décès en 2015."
+     },
+     "s": "joACOR"
+    },
+    {
+     "n": {
+      "en": "\"My Nationality is the Right of My Family\" coalition",
+      "fr": "Coalition « Ma nationalité est le droit de ma famille »"
+     },
+     "r": {
+      "en": "Coalition of civil society groups and individuals formed in 2013 to push for legal change.",
+      "fr": "Coalition d'associations et de personnes formée en 2013 pour obtenir une réforme."
+     },
+     "s": "joACOR"
+    }
+   ],
+   "src": [
+    "unhcr26",
+    "joACOR",
+    "joHRW",
+    "joAB",
+    "joHRWqa",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "res",
+    "s54": false,
+    "s61": false
+   },
+   "practice": {
+    "en": "The 2014 services decision requires the mother to have lived legally in Jordan for five years. HRW reported in 2018 that many children still struggled to renew residency, get work permits and use subsidised health care.",
+    "fr": "La décision de 2014 exige que la mère ait résidé légalement en Jordanie pendant cinq ans. HRW signalait en 2018 que beaucoup d'enfants peinaient encore à renouveler leur titre de séjour, obtenir un permis de travail ou accéder aux soins subventionnés."
+   },
+   "scale": {
+    "en": "In 2014 the Interior Ministry counted 88,983 Jordanian women married to non-Jordanians and 355,932 children registered to these families.",
+    "fr": "En 2014, le ministère de l'Intérieur recensait 88 983 Jordaniennes mariées à des non-Jordaniens et 355 932 enfants enregistrés dans ces familles."
+   },
+   "iso": [
+    "JO",
+    "JOR"
+   ],
+   "un": [
+    {
+     "y": "2012",
+     "b": "CEDAW",
+     "s": "unJor12",
+     "t": {
+      "en": "The Committee recommended that Jordan remove discrimination from its Nationality Law.",
+      "fr": "Le Comité a recommandé à la Jordanie d'abroger les dispositions discriminatoires de sa loi sur la nationalité."
+     }
+    },
+    {
+     "y": "2023",
+     "b": "CRC",
+     "s": "unJor23",
+     "t": {
+      "en": "The delegation said the nationality law had been shaped by several considerations, including sovereignty.",
+      "fr": "La délégation a expliqué que la loi sur la nationalité répondait à plusieurs considérations, dont la souveraineté."
+     }
+    }
+   ]
+  },
+  {
+   "id": "760",
+   "slug": "syria",
+   "name": {
+    "en": "Syria",
+    "fr": "Syrie"
+   },
+   "status": "t2",
+   "proposal": true,
+   "law": "Legislative Decree 276 of 1969, art. 3",
+   "rule": {
+    "en": "Syrian mothers can confer nationality only on a child born in Syria whose father does not establish filiation.",
+    "fr": "Les mères syriennes ne transmettent leur nationalité qu'à un enfant né en Syrie dont le père n'établit pas la filiation."
+   },
+   "risk": {
+    "en": "Children born to Syrian women in exile, or whose fathers are missing, dead or foreign, may have no nationality. The safeguard does not reach children born in host countries.",
+    "fr": "Les enfants de Syriennes nés en exil, ou dont le père est disparu, décédé ou étranger, peuvent n'avoir aucune nationalité. La garantie ne couvre pas les enfants nés dans les pays d'accueil."
+   },
+   "reform": {
+    "en": "On 4 November 2026 in Geneva, the Minister of Social Affairs said a proposal letting mothers pass on nationality under certain conditions was awaiting approval.",
+    "fr": "Le 4 novembre 2026 à Genève, la ministre des Affaires sociales a annoncé qu'une proposition permettant aux mères de transmettre la nationalité sous conditions attendait son approbation."
+   },
+   "actors": [
+    {
+     "n": "Hawiati (MENA Statelessness Network), NCTJ, UN Women",
+     "r": {
+      "en": "Convened over 100 stakeholders, including affected communities, at Damascus University on 30 March 2026 to discuss reform.",
+      "fr": "Ont réuni plus de 100 acteurs, dont des personnes concernées, à l'Université de Damas le 30 mars 2026."
+     },
+     "s": "syUNW"
+    },
+    {
+     "n": "Syrians for Truth and Justice",
+     "r": {
+      "en": "Legal paper (Sept 2026) proposing automatic conferral and regularisation of children born before reform.",
+      "fr": "Note juridique (sept. 2026) proposant la transmission automatique et la régularisation des enfants nés avant la réforme."
+     },
+     "s": "sySTJ"
+    }
+   ],
+   "src": [
+    "unhcr26",
+    "syEnab",
+    "syUNW",
+    "sySTJ",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-11",
+   "ob": {
+    "cedaw": "res",
+    "s54": false,
+    "s61": false
+   },
+   "iso": [
+    "SY",
+    "SYR"
+   ],
+   "un": [
+    {
+     "y": "2022",
+     "b": "CMW",
+     "s": "unSyr22",
+     "t": {
+      "en": "The government said a study had examined allowing Syrian women to pass nationality to their children.",
+      "fr": "Le gouvernement a indiqué qu'une étude avait examiné la possibilité pour les Syriennes de transmettre leur nationalité à leurs enfants."
+     }
+    },
+    {
+     "y": "2024",
+     "b": "CCPR",
+     "s": "unSyr24",
+     "t": {
+      "en": "An expert asked Syria to clarify the rules on Syrian women passing nationality to their children.",
+      "fr": "Un expert a demandé à la Syrie de clarifier les règles de transmission de la nationalité par les Syriennes à leurs enfants."
+     }
+    }
+   ]
+  },
+  {
+   "id": "682",
+   "slug": "saudi-arabia",
+   "name": {
+    "en": "Saudi Arabia",
+    "fr": "Arabie saoudite"
+   },
+   "status": "t2",
+   "law": "Saudi Arabian Citizenship System, Decision No. 4 of 25/1/1374 AH, arts. 7, 8",
+   "rule": {
+    "en": "A Saudi mother confers nationality, wherever the child is born, only if the father is unknown or stateless. A child born in Saudi Arabia to a Saudi mother and foreign father may apply for naturalisation within a year of majority, if a permanent resident, without serious convictions and fluent in Arabic.",
+    "fr": "Une mère saoudienne ne transmet sa nationalité, quel que soit le lieu de naissance, que si le père est inconnu ou apatride. Un enfant né en Arabie saoudite d'une Saoudienne et d'un père étranger peut demander la naturalisation dans l'année suivant sa majorité, s'il est résident permanent, sans condamnation grave et parle arabe."
+   },
+   "risk": {
+    "en": "Children wait until adulthood for a discretionary decision.",
+    "fr": "Les enfants attendent la majorité pour une décision discrétionnaire."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26",
+    "gcenrMena",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "res",
+    "s54": false,
+    "s61": false
+   },
+   "iso": [
+    "SA",
+    "SAU"
+   ],
+   "un": [
+    {
+     "y": "2024",
+     "b": "CEDAW",
+     "s": "unSau24",
+     "t": {
+      "en": "An expert noted that children of Saudi women married to foreign men are not automatically Saudi nationals, and asked whether the law would be amended.",
+      "fr": "Une experte a relevé que les enfants de Saoudiennes mariées à des étrangers n'obtiennent pas automatiquement la nationalité saoudienne, et a demandé si la loi serait modifiée."
+     }
+    },
+    {
+     "y": "2024",
+     "b": "CERD",
+     "s": "unSau24b",
+     "t": {
+      "en": "The delegation said that children of a Saudi mother and a stateless father receive Saudi nationality.",
+      "fr": "La délégation a indiqué que les enfants d'une mère saoudienne et d'un père apatride reçoivent la nationalité saoudienne."
+     }
+    }
+   ]
+  },
+  {
+   "id": "784",
+   "slug": "uae",
+   "name": {
+    "en": "United Arab Emirates",
+    "fr": "Émirats arabes unis"
+   },
+   "status": "t2",
+   "law": "Federal Law No. 17 of 1972, arts. 2, 10-bis",
+   "rule": {
+    "en": "Children of unknown, stateless or unestablished fathers acquire nationality at birth through the mother. Children of Emirati mothers married to foreigners may apply from age six.",
+    "fr": "Les enfants de pères inconnus, apatrides ou à filiation non établie acquièrent la nationalité par la mère à la naissance. Les enfants de mères émiriennes mariées à des étrangers peuvent la demander dès six ans."
+   },
+   "risk": {
+    "en": "Application is discretionary, not a right.",
+    "fr": "La demande reste discrétionnaire, ce n'est pas un droit."
+   },
+   "reform": {
+    "en": "Partial reform in 2017.",
+    "fr": "Réforme partielle en 2017."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "res",
+    "s54": false,
+    "s61": false
+   },
+   "iso": [
+    "AE",
+    "ARE"
+   ],
+   "un": [
+    {
+     "y": "2022",
+     "b": "CEDAW",
+     "s": "unAre22",
+     "t": {
+      "en": "An expert welcomed the amended citizenship law and asked whether the UAE planned to amend article 17 so that children of Emirati women receive citizenship at birth.",
+      "fr": "Une experte a salué la modification de la loi sur la citoyenneté et a demandé si les Émirats prévoyaient de modifier l'article 17 pour que les enfants d'Émiriennes reçoivent la citoyenneté à la naissance."
+     }
+    }
+   ]
+  },
+  {
+   "id": "512",
+   "slug": "oman",
+   "name": {
+    "en": "Oman",
+    "fr": "Oman"
+   },
+   "status": "t2",
+   "law": "Royal Decree No. 17/2025, arts. 11, 12, 15, 22",
+   "rule": {
+    "en": "Omani mothers confer nationality only if the father has not established filiation, or was Omani and is now stateless. A child of a foreign father may apply for naturalisation only if the mother is widowed, divorced for five years or abandoned for at least ten, after five to ten years of residence.",
+    "fr": "Les mères omanaises ne transmettent leur nationalité que si le père n'a pas établi la filiation, ou était omanais et est devenu apatride. L'enfant d'un père étranger ne peut demander la naturalisation que si la mère est veuve, divorcée depuis cinq ans ou abandonnée depuis au moins dix ans, après cinq à dix ans de résidence."
+   },
+   "risk": {
+    "en": "Married mothers with foreign husbands remain excluded.",
+    "fr": "Les mères mariées à un étranger restent exclues."
+   },
+   "reform": {
+    "en": "New nationality decree in 2025 added limited routes.",
+    "fr": "Le nouveau décret de 2025 a ajouté des voies limitées."
+   },
+   "actors": [
+    {
+     "n": {
+      "en": "An Omani women's rights advocate",
+      "fr": "Une militante omanaise des droits des femmes"
+     },
+     "r": {
+      "en": "Opinion piece on the rights of children of Omani women, published by GCENR (Oct 2026).",
+      "fr": "Tribune sur les droits des enfants de mères omanaises, publiée par la GCENR (oct. 2026)."
+     },
+     "s": "omOp"
+    }
+   ],
+   "src": [
+    "unhcr26",
+    "omOp",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-10",
+   "ob": {
+    "cedaw": "res",
+    "s54": false,
+    "s61": false
+   },
+   "iso": [
+    "OM",
+    "OMN"
+   ],
+   "un": [
+    {
+     "y": "2023",
+     "b": "CRC",
+     "s": "unOmn23",
+     "t": {
+      "en": "The explanation given was that a child of an Omani mother and a foreign father would hold two nationalities, which Oman does not allow.",
+      "fr": "L'explication donnée était qu'un enfant d'une mère omanaise et d'un père étranger aurait deux nationalités, ce qu'Oman n'autorise pas."
+     }
+    },
+    {
+     "y": "2024",
+     "b": "CEDAW",
+     "s": "unOmn24",
+     "t": {
+      "en": "The same point came up again: Oman does not recognise dual nationality, and Omani women married to foreigners cannot pass nationality to their children.",
+      "fr": "Le même point est revenu : Oman ne reconnaît pas la double nationalité, et les Omanaises mariées à un étranger ne peuvent pas transmettre leur nationalité à leurs enfants."
+     }
+    }
+   ]
+  },
+  {
+   "id": "768",
+   "slug": "togo",
+   "name": {
+    "en": "Togo",
+    "fr": "Togo"
+   },
+   "status": "t2",
+   "law": "Constitution 2024 (annex, art. 14); Nationality Law 1978, arts. 2, 3",
+   "rule": {
+    "en": "Togolese mothers confer nationality only if the father is stateless or of unknown nationality.",
+    "fr": "Les mères togolaises ne transmettent leur nationalité que si le père est apatride ou de nationalité inconnue."
+   },
+   "risk": {
+    "en": "Children of foreign fathers who cannot or do not transmit their nationality are not covered. UNHCR notes the provision conflicts with the 2024 Constitution.",
+    "fr": "Les enfants de pères étrangers qui ne peuvent ou ne veulent transmettre leur nationalité ne sont pas couverts. Le HCR relève que la disposition contredit la Constitution de 2024."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "party",
+    "s54": true,
+    "s61": true
+   },
+   "iso": [
+    "TG",
+    "TGO"
+   ],
+   "un": [
+    {
+     "y": "2026",
+     "b": "CEDAWngo",
+     "s": "unTgo26",
+     "t": {
+      "en": "Civil society speakers urged Togo to bring the Children's Code, the Nationality Code and the Constitution into line with one another.",
+      "fr": "Des intervenants de la société civile ont appelé le Togo à harmoniser le Code de l'enfant, le Code de la nationalité et la Constitution."
+     }
+    }
+   ]
+  },
+  {
+   "id": "108",
+   "slug": "burundi",
+   "name": {
+    "en": "Burundi",
+    "fr": "Burundi"
+   },
+   "status": "t2",
+   "law": "Constitution 2018, art. 12; Law 1/013 of 2000, arts. 2, 3(c)",
+   "rule": {
+    "en": "Mothers confer nationality only on a child born out of wedlock whose father is unknown or has disowned the child. Naturalised mothers face further limits.",
+    "fr": "Les mères ne transmettent leur nationalité qu'à un enfant né hors mariage dont le père est inconnu ou l'a désavoué. Les mères naturalisées font face à d'autres limites."
+   },
+   "risk": {
+    "en": "Children of married mothers and foreign or refugee fathers are exposed.",
+    "fr": "Les enfants de mères mariées à un étranger ou un réfugié sont exposés."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "reform": {
+    "en": "The 2018 Constitution guarantees equality, but the 2000 nationality law has not been reformed.",
+    "fr": "La Constitution de 2018 garantit l'égalité, mais la loi de 2000 n'a pas été réformée."
+   },
+   "ob": {
+    "cedaw": "party",
+    "s54": false,
+    "s61": false
+   },
+   "other": [
+    "nat"
+   ],
+   "oth": {
+    "en": "Also listed by UNHCR for discrimination against naturalised mothers.",
+    "fr": "Également signalé par le HCR pour discrimination envers les mères naturalisées."
+   },
+   "iso": [
+    "BI",
+    "BDI"
+   ],
+   "un": [
+    {
+     "y": "2025",
+     "b": "CERD",
+     "s": "unBdi25",
+     "t": {
+      "en": "Experts cited reports that provisions of the nationality law put children, particularly those of Burundian mothers, at greater risk of having no nationality.",
+      "fr": "Les experts ont cité des informations selon lesquelles des dispositions de la loi sur la nationalité exposent les enfants, en particulier ceux de mères burundaises, à un risque accru d'apatridie."
+     }
+    }
+   ]
+  },
+  {
+   "id": "748",
+   "slug": "eswatini",
+   "name": {
+    "en": "Eswatini",
+    "fr": "Eswatini"
+   },
+   "status": "t2",
+   "law": "Constitution 2005, s. 43; Citizenship Act 1992, s. 7",
+   "mk": [
+    31.47,
+    -26.52
+   ],
+   "rule": {
+    "en": "Swazi mothers confer nationality only on a child born out of wedlock whose father has not claimed the child under customary law.",
+    "fr": "Les mères swazies ne transmettent leur nationalité qu'à un enfant né hors mariage non reconnu par le père selon la coutume."
+   },
+   "risk": {
+    "en": "Eswatini is described as the only country in southern Africa where women still cannot pass citizenship to their children.",
+    "fr": "L'Eswatini est décrit comme le seul pays d'Afrique australe où les femmes ne peuvent toujours pas transmettre leur nationalité."
+   },
+   "reform": {
+    "en": "Pledged reform in 2019 and reaffirmed at the 2023 Geneva summit; no law enacted yet.",
+    "fr": "Engagement de réforme en 2019, réaffirmé au sommet de Genève de 2023 ; aucune loi adoptée."
+   },
+   "actors": [
+    {
+     "n": "Machakata v. Minister of Home Affairs",
+     "r": {
+      "en": "Court case filed in 2023 on behalf of children born in Eswatini to a foreign father, asking for a reading of the law without gender discrimination.",
+      "fr": "Recours déposé en 2023 pour des enfants nés en Eswatini d'un père étranger, demandant une interprétation de la loi sans discrimination de genre."
+     },
+     "s": "szCRA"
+    }
+   ],
+   "src": [
+    "unhcr26",
+    "szCRA",
+    "summit23",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "party",
+    "s54": true,
+    "s61": true
+   },
+   "iso": [
+    "SZ",
+    "SWZ"
+   ],
+   "un": []
+  },
+  {
+   "id": "096",
+   "slug": "brunei",
+   "name": {
+    "en": "Brunei Darussalam",
+    "fr": "Brunéi Darussalam"
+   },
+   "status": "t2",
+   "law": "Nationality Act, arts. 4, 6",
+   "mk": [
+    114.73,
+    4.53
+   ],
+   "rule": {
+    "en": "Children of Bruneian mothers obtain nationality only through a discretionary application. Children of Bruneian fathers acquire it automatically if the birth is registered within six months.",
+    "fr": "Les enfants de mères brunéiennes n'obtiennent la nationalité que par demande discrétionnaire. Ceux de pères brunéiens l'acquièrent automatiquement si la naissance est enregistrée sous six mois."
+   },
+   "risk": {
+    "en": "A refused or delayed application leaves the child without nationality if the father cannot transmit his.",
+    "fr": "Un refus ou un retard laisse l'enfant sans nationalité si le père ne peut transmettre la sienne."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "res",
+    "s54": false,
+    "s61": false
+   },
+   "iso": [
+    "BN",
+    "BRN"
+   ],
+   "un": []
+  },
+  {
+   "id": "364",
+   "slug": "iran",
+   "name": {
+    "en": "Iran",
+    "fr": "Iran"
+   },
+   "status": "t2",
+   "law": "Civil Code 1928, art. 976; amendment of 7 September 2021 (after the 2019 reform)",
+   "rule": {
+    "en": "Children of Iranian women married to foreign men may be granted nationality on the mother's application before age 18; adults may apply themselves. Grants are discretionary and need a security check.",
+    "fr": "Les enfants d'Iraniennes mariées à des étrangers peuvent obtenir la nationalité sur demande de la mère avant 18 ans ; les adultes peuvent la demander eux-mêmes. L'octroi est discrétionnaire et soumis à un contrôle de sécurité."
+   },
+   "risk": {
+    "en": "Many affected children have Afghan fathers; UNHCR reported about 75,000 children eligible under the 2019 law.",
+    "fr": "Beaucoup d'enfants concernés ont un père afghan ; le HCR a recensé environ 75 000 enfants éligibles au titre de la loi de 2019."
+   },
+   "reform": {
+    "en": "2019 partial reform after more than a decade of activism; a restrictive 2024 draft was withdrawn in January 2025.",
+    "fr": "Réforme partielle en 2019 après plus de dix ans de mobilisation ; un projet restrictif de 2024 a été retiré en janvier 2025."
+   },
+   "actors": [
+    {
+     "n": {
+      "en": "Iranian women's and refugee-rights advocates",
+      "fr": "Militantes iraniennes des droits des femmes et des réfugiés"
+     },
+     "r": {
+      "en": "Campaigned for over a decade before the 2019 amendment.",
+      "fr": "Ont fait campagne plus de dix ans avant l'amendement de 2019."
+     },
+     "s": "irHRW"
+    }
+   ],
+   "src": [
+    "unhcr26",
+    "irHRW",
+    "irUNHCR",
+    "irAP",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "none",
+    "s54": false,
+    "s61": false
+   },
+   "practice": {
+    "en": "Applications go through a security check of the father. The first birth certificates and ID cards under the 2019 law were issued in late 2020.",
+    "fr": "Les demandes passent par un contrôle de sécurité du père. Les premiers actes de naissance et cartes d'identité au titre de la loi de 2019 ont été délivrés fin 2020."
+   },
+   "scale": {
+    "en": "According to the government, about 75,000 children were eligible to apply under the 2019 law.",
+    "fr": "Selon le gouvernement, environ 75 000 enfants pouvaient déposer une demande au titre de la loi de 2019."
+   },
+   "iso": [
+    "IR",
+    "IRN"
+   ],
+   "un": []
+  },
+  {
+   "id": "729",
+   "slug": "sudan",
+   "name": {
+    "en": "Sudan",
+    "fr": "Soudan"
+   },
+   "status": "t2",
+   "law": "Constitutional Charter 2019, art. 45; Nationality Act 1994, art. 4; Regulation 2005, art. 6",
+   "rule": {
+    "en": "Sudanese mothers may confer nationality on application; the regulation requires the father's permission while the marriage lasts.",
+    "fr": "Les mères soudanaises peuvent transmettre leur nationalité sur demande ; le règlement exige l'accord du père pendant le mariage."
+   },
+   "risk": {
+    "en": "War and displacement make the father's permission and documents hard to obtain.",
+    "fr": "La guerre et le déplacement rendent difficile l'obtention de l'accord et des documents du père."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "reform": {
+    "en": "The 2019 Constitutional Charter says anyone born to a Sudanese mother or father has an inalienable right to nationality; the law and regulation have not caught up.",
+    "fr": "La Charte constitutionnelle de 2019 reconnaît un droit inaliénable à la nationalité à toute personne née d'une mère ou d'un père soudanais ; la loi et le règlement n'ont pas suivi."
+   },
+   "ob": {
+    "cedaw": "none",
+    "s54": false,
+    "s61": false
+   },
+   "iso": [
+    "SD",
+    "SDN"
+   ],
+   "un": []
+  },
+  {
+   "id": "524",
+   "slug": "nepal",
+   "name": {
+    "en": "Nepal",
+    "fr": "Népal"
+   },
+   "status": "t2",
+   "law": "Constitution 2015, art. 11; Citizenship Act (amended Sept. 2025)",
+   "rule": {
+    "en": "Children of Nepali women married to foreign men can obtain citizenship only by naturalisation. A child born in Nepal to a Nepali mother and unknown father may get citizenship by descent, which is very difficult in practice.",
+    "fr": "Les enfants de Népalaises mariées à des étrangers n'obtiennent la citoyenneté que par naturalisation. Un enfant né au Népal d'une mère népalaise et d'un père inconnu peut l'obtenir par filiation, ce qui reste très difficile en pratique."
+   },
+   "risk": {
+    "en": "Officials often demand the father's documents, which single mothers cannot provide.",
+    "fr": "L'administration exige souvent les documents du père, que les mères seules ne peuvent fournir."
+   },
+   "reform": {
+    "en": "A September 2025 amendment eased self-declaration where the father cannot be identified or traced.",
+    "fr": "Un amendement de septembre 2025 a facilité l'auto-déclaration lorsque le père ne peut être identifié ou retrouvé."
+   },
+   "actors": [
+    {
+     "n": "Citizenship Affected People's Network (CAPN)",
+     "r": {
+      "en": "Founded by Deepti Gurung after years of seeking citizenship for her daughters; now a national movement.",
+      "fr": "Fondé par Deepti Gurung après des années de démarches pour la citoyenneté de ses filles ; devenu un mouvement national."
+     },
+     "s": "npUNHCR"
+    },
+    {
+     "n": "Forum for Women, Law and Development (FWLD)",
+     "r": {
+      "en": "Litigated individual cases and worked with parliament. Neha Gurung, who won her own citizenship in 2017, joined as a lawyer.",
+      "fr": "A plaidé des cas individuels et travaillé avec le Parlement. Neha Gurung, devenue citoyenne en 2017, l'a rejoint comme avocate."
+     },
+     "s": "npNeha"
+    }
+   ],
+   "src": [
+    "unhcr26",
+    "npUNHCR",
+    "npNeha",
+    "npCtx",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "party",
+    "s54": false,
+    "s61": false
+   },
+   "practice": {
+    "en": "Single mothers report that officials ask for the father's documents before processing a child's citizenship, which can block applications.",
+    "fr": "Des mères seules rapportent que l'administration exige les documents du père avant de traiter la demande de l'enfant, ce qui peut la bloquer."
+   },
+   "scale": {
+    "en": "FWLD estimated that more than one million people could benefit from citizenship reforms.",
+    "fr": "Le FWLD estimait que plus d'un million de personnes pourraient bénéficier des réformes de la citoyenneté."
+   },
+   "iso": [
+    "NP",
+    "NPL"
+   ],
+   "un": [
+    {
+     "y": "2025",
+     "b": "CEDAW",
+     "s": "unNpl25",
+     "t": {
+      "en": "Experts raised Nepalese women's right to confer citizenship on their spouses and children.",
+      "fr": "Les expertes ont soulevé le droit des Népalaises de transmettre leur citoyenneté à leur conjoint et à leurs enfants."
+     }
+    }
+   ]
+  },
+  {
+   "id": "044",
+   "slug": "bahamas",
+   "name": {
+    "en": "The Bahamas",
+    "fr": "Bahamas"
+   },
+   "status": "t3",
+   "law": "Constitution, arts. 6, 8, 9, 14; Nationality Act, s. 4",
+   "rule": {
+    "en": "A child born abroad to a Bahamian mother and foreign husband may only apply between 18 and 21, and only if holding no other nationality. A child born abroad out of wedlock takes nationality from the mother only if she was born in The Bahamas.",
+    "fr": "Un enfant né à l'étranger d'une Bahaméenne et d'un mari étranger ne peut demander la nationalité qu'entre 18 et 21 ans, et s'il n'en a aucune autre. Un enfant né hors mariage à l'étranger ne la reçoit de sa mère que si elle est née aux Bahamas."
+   },
+   "risk": {
+    "en": "Children born abroad can be stateless until adulthood.",
+    "fr": "Les enfants nés à l'étranger peuvent rester apatrides jusqu'à la majorité."
+   },
+   "reform": {
+    "en": "Referendums in 2002 and 2016 failed. A 2023 Privy Council ruling and a 2024 Passport Act amendment brought partial change.",
+    "fr": "Les référendums de 2002 et 2016 ont échoué. Un arrêt du Conseil privé (2023) et un amendement de 2024 ont apporté un changement partiel."
+   },
+   "actors": [
+    {
+     "n": {
+      "en": "Five Bahamian-born claimants (Rolle and others)",
+      "fr": "Cinq requérants nés aux Bahamas (Rolle et autres)"
+     },
+     "r": {
+      "en": "Took their case to the Privy Council, which confirmed in 2023 that birth in The Bahamas to a Bahamian parent confers citizenship regardless of marital status.",
+      "fr": "Ont porté l'affaire devant le Conseil privé, qui a confirmé en 2023 que la naissance aux Bahamas d'un parent bahaméen confère la nationalité quel que soit le statut marital."
+     },
+     "s": "bsPC"
+    }
+   ],
+   "src": [
+    "unhcr26",
+    "bsPC",
+    "bsTrib",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "res",
+    "s54": false,
+    "s61": false
+   },
+   "other": [
+    "adopt"
+   ],
+   "oth": {
+    "en": "A Bahamian woman can confer nationality on an adopted child only if she adopts as a single parent.",
+    "fr": "Une Bahaméenne ne transmet sa nationalité à un enfant adopté que si elle adopte seule."
+   },
+   "iso": [
+    "BS",
+    "BHS"
+   ],
+   "un": [
+    {
+     "y": "2018",
+     "b": "CEDAWngo",
+     "s": "unBhs18",
+     "t": {
+      "en": "Civil society speakers pointed to the failed 2016 referendum, which would have written equality between women and men into the Constitution.",
+      "fr": "Des intervenants de la société civile ont évoqué l'échec du référendum de 2016, qui aurait inscrit l'égalité entre les femmes et les hommes dans la Constitution."
+     }
+    }
+   ]
+  },
+  {
+   "id": "052",
+   "slug": "barbados",
+   "name": {
+    "en": "Barbados",
+    "fr": "Barbade"
+   },
+   "status": "t3",
+   "law": "Constitution, arts. 4, 5, 10(2)",
+   "mk": [
+    -59.55,
+    13.17
+   ],
+   "rule": {
+    "en": "Barbadian mothers cannot confer nationality on children born abroad; fathers can. Children born in Barbados acquire it at birth.",
+    "fr": "Les mères barbadiennes ne transmettent pas leur nationalité aux enfants nés à l'étranger ; les pères, si. Les enfants nés à la Barbade l'acquièrent à la naissance."
+   },
+   "risk": {
+    "en": "Risk concentrates on children born abroad to Barbadian mothers.",
+    "fr": "Le risque touche les enfants nés à l'étranger de mères barbadiennes."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "party",
+    "s54": true,
+    "s61": false
+   },
+   "other": [
+    "adopt"
+   ],
+   "oth": {
+    "en": "Also listed by UNHCR for unequal conferral on adopted children.",
+    "fr": "Également signalée par le HCR pour une transmission inégale aux enfants adoptés."
+   },
+   "iso": [
+    "BB",
+    "BRB"
+   ],
+   "un": [
+    {
+     "y": "2018",
+     "b": "UPR",
+     "s": "unBrb18",
+     "t": {
+      "en": "Barbados accepted two recommendations, from Ecuador and Slovakia, to let Barbadian mothers pass nationality to children born abroad. As of 2023 the law had not been changed.",
+      "fr": "La Barbade a accepté deux recommandations, de l'Équateur et de la Slovaquie, visant à permettre aux mères barbadiennes de transmettre leur nationalité aux enfants nés à l'étranger. En 2023, la loi n'avait pas été modifiée."
+     }
+    }
+   ]
+  },
+  {
+   "id": "296",
+   "slug": "kiribati",
+   "name": {
+    "en": "Kiribati",
+    "fr": "Kiribati"
+   },
+   "status": "t3",
+   "law": "Constitution 1979, arts. 25, 29",
+   "mk": [
+    173.0,
+    1.42
+   ],
+   "rule": {
+    "en": "Children born in Kiribati are nationals unless they acquire another nationality at birth. Discrimination remains for children born abroad and for naturalised women, who cannot pass on nationality as naturalised men can.",
+    "fr": "Les enfants nés à Kiribati sont nationaux sauf s'ils acquièrent une autre nationalité à la naissance. La discrimination subsiste pour les enfants nés à l'étranger et pour les femmes naturalisées, qui ne peuvent transmettre leur nationalité comme les hommes naturalisés."
+   },
+   "risk": {
+    "en": "Children born abroad and children of naturalised mothers are most exposed.",
+    "fr": "Les enfants nés à l'étranger et ceux de mères naturalisées sont les plus exposés."
+   },
+   "reform": {
+    "en": "Government reaffirmed its commitment to reform at the 2023 Geneva summit.",
+    "fr": "Le gouvernement a réaffirmé son engagement de réforme au sommet de Genève de 2023."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26",
+    "summit23",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "party",
+    "s54": true,
+    "s61": true
+   },
+   "other": [
+    "adopt",
+    "nat"
+   ],
+   "oth": {
+    "en": "A woman can confer nationality on an adopted child only as a single parent; naturalised women cannot pass on nationality.",
+    "fr": "Une femme ne transmet sa nationalité à un enfant adopté qu'en adoptant seule ; les femmes naturalisées ne la transmettent pas."
+   },
+   "iso": [
+    "KI",
+    "KIR"
+   ],
+   "un": [
+    {
+     "y": "2022",
+     "b": "CRC",
+     "s": "unKir22",
+     "t": {
+      "en": "The delegation said reviews were under way to amend the law so that Kiribati women can pass nationality to their children and spouses.",
+      "fr": "La délégation a indiqué qu'un réexamen était en cours pour permettre aux femmes de Kiribati de transmettre leur nationalité à leurs enfants et à leur conjoint."
+     }
+    }
+   ]
+  },
+  {
+   "id": "368",
+   "slug": "iraq",
+   "name": {
+    "en": "Iraq",
+    "fr": "Irak"
+   },
+   "status": "t3",
+   "law": "Constitution 2005, art. 18; Nationality Act 26/2006, arts. 3, 4",
+   "rule": {
+    "en": "The law contradicts itself. Article 3 says a child of an Iraqi father or an Iraqi mother is Iraqi. Article 4 says a child born abroad to an Iraqi mother and an unknown or stateless father may only apply for naturalisation within one year after adulthood.",
+    "fr": "La loi se contredit. L'article 3 dispose qu'un enfant de père ou de mère irakien est irakien. L'article 4 prévoit qu'un enfant né à l'étranger d'une Irakienne et d'un père inconnu ou apatride ne peut demander la naturalisation que dans l'année suivant sa majorité."
+   },
+   "risk": {
+    "en": "Children born abroad during displacement are most exposed.",
+    "fr": "Les enfants nés à l'étranger pendant le déplacement sont les plus exposés."
+   },
+   "reform": {
+    "en": "The government reaffirmed its commitment to full equality at the 2023 Geneva summit.",
+    "fr": "Le gouvernement a réaffirmé son engagement en faveur de l'égalité au sommet de Genève de 2023."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26",
+    "summit23",
+    "gcenrMena",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "party",
+    "s54": false,
+    "s61": false
+   },
+   "obn": {
+    "en": "Iraq's original reservation also covered Article 9; the current UN list of its reservations no longer includes it.",
+    "fr": "La réserve initiale de l'Irak visait aussi l'article 9 ; la liste actuelle de l'ONU ne l'inclut plus."
+   },
+   "iso": [
+    "IQ",
+    "IRQ"
+   ],
+   "un": [
+    {
+     "y": "2024",
+     "b": "CERD",
+     "s": "unIrq24",
+     "t": {
+      "en": "The delegation said that, after a legal amendment, both mothers and fathers can pass on nationality. Compare this with the rule above for children born abroad.",
+      "fr": "La délégation a affirmé qu'après une modification de la loi, les mères comme les pères peuvent transmettre la nationalité. À comparer avec la règle ci-dessus pour les enfants nés à l'étranger."
+     }
+    }
+   ]
+  },
+  {
+   "id": "478",
+   "slug": "mauritania",
+   "name": {
+    "en": "Mauritania",
+    "fr": "Mauritanie"
+   },
+   "status": "t3",
+   "law": "Nationality Code 1961, art. 8; Law 2010-023, art. 13",
+   "rule": {
+    "en": "Children born in Mauritania to a Mauritanian mother and foreign father are nationals. Children born abroad can only opt for nationality in the year before majority. Mothers confer automatically when the father is unknown or stateless.",
+    "fr": "Les enfants nés en Mauritanie d'une Mauritanienne et d'un père étranger sont nationaux. Ceux nés à l'étranger ne peuvent opter que dans l'année précédant leur majorité. La mère transmet automatiquement si le père est inconnu ou apatride."
+   },
+   "risk": {
+    "en": "Children born abroad wait until adolescence.",
+    "fr": "Les enfants nés à l'étranger attendent l'adolescence."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-03",
+   "ob": {
+    "cedaw": "party",
+    "s54": false,
+    "s61": false
+   },
+   "iso": [
+    "MR",
+    "MRT"
+   ],
+   "un": [
+    {
+     "y": "2023",
+     "b": "CEDAW",
+     "s": "unMrt23",
+     "t": {
+      "en": "An expert noted that Mauritanian mothers cannot pass citizenship to their children at birth, and asked whether the Nationality Code would be amended.",
+      "fr": "Une experte a relevé que les mères mauritaniennes ne peuvent pas transmettre leur nationalité à leurs enfants dès la naissance, et a demandé si le Code de la nationalité serait modifié."
+     }
+    }
+   ]
+  },
+  {
+   "id": "458",
+   "slug": "malaysia",
+   "name": {
+    "en": "Malaysia",
+    "fr": "Malaisie"
+   },
+   "status": "pending",
+   "year": 2025,
+   "law": "Federal Constitution, arts. 14, 15; Constitution (Amendment) Act 2025 (Act A1752)",
+   "rule": {
+    "en": "Today, children born abroad to Malaysian mothers and foreign fathers must apply through a discretionary registration; Malaysian fathers confer automatically.",
+    "fr": "Aujourd'hui, les enfants nés à l'étranger d'une Malaisienne et d'un père étranger doivent passer par un enregistrement discrétionnaire ; les pères malaisiens transmettent automatiquement."
+   },
+   "risk": {
+    "en": "Families may need foreign passports and visas for children to live in Malaysia. About 7,000 applications in the citizenship backlog concerned such children; by September 2026 only hundreds were undecided.",
+    "fr": "Les familles peuvent avoir besoin de passeports et visas étrangers pour leurs enfants. Environ 7 000 demandes en souffrance concernaient ces enfants ; en septembre 2026, il en restait quelques centaines."
+   },
+   "reform": {
+    "en": "Parliament passed the amendment in late 2024; royal assent March 2025. As of 17 November 2026 it was not in force and will not apply to children born before. A 2025 settlement lets those children apply under Article 15(2).",
+    "fr": "Le Parlement a adopté l'amendement fin 2024 ; sanction royale en mars 2025. Au 17 novembre 2026, il n'était pas en vigueur et ne s'appliquera pas aux enfants nés avant. Un accord de 2025 permet à ces enfants de demander la nationalité au titre de l'article 15(2)."
+   },
+   "actors": [
+    {
+     "n": {
+      "en": "Family Frontiers and six mothers",
+      "fr": "Family Frontiers et six mères"
+     },
+     "r": {
+      "en": "Sued the government in 2020 and won at the High Court in 2021; their Impacted Mothers Network spoke at the 2023 Geneva summit. Now pushing for children who have aged out.",
+      "fr": "Ont poursuivi l'État en 2020 et gagné devant la Haute Cour en 2021 ; leur réseau de mères a pris la parole au sommet de Genève de 2023. Plaident désormais pour les enfants devenus majeurs."
+     },
+     "s": "myCase"
+    }
+   ],
+   "src": [
+    "unhcr26",
+    "myStar",
+    "myBernama",
+    "myCase",
+    "myFF",
+    "myInq",
+    "tcCEDAW",
+    "w54",
+    "w61"
+   ],
+   "asOf": "2026-11",
+   "ob": {
+    "cedaw": "res",
+    "s54": false,
+    "s61": false
+   },
+   "practice": {
+    "en": "Under the discretionary route, Family Frontiers reported that the Home Ministry approved 142 of more than 4,000 applications between 2013 and 2018.",
+    "fr": "Selon Family Frontiers, la voie discrétionnaire n'a abouti qu'à 142 approbations sur plus de 4 000 demandes entre 2013 et 2018."
+   },
+   "scale": {
+    "en": "About 7,000 applications in the citizenship backlog concerned children born abroad to Malaysian mothers.",
+    "fr": "Environ 7 000 demandes en souffrance concernaient des enfants nés à l'étranger de mères malaisiennes."
+   },
+   "iso": [
+    "MY",
+    "MYS"
+   ],
+   "un": [
+    {
+     "y": "2024",
+     "b": "CEDAW",
+     "s": "unMys24",
+     "t": {
+      "en": "An expert said discriminatory nationality laws continued to undermine women's equality.",
+      "fr": "Une experte a estimé que les lois discriminatoires sur la nationalité continuaient de porter atteinte à l'égalité des femmes."
+     }
+    },
+    {
+     "y": "2026",
+     "b": "CRC",
+     "s": "unMys26",
+     "t": {
+      "en": "The delegation said the Federal Constitution was amended in 2025 to grant citizenship to children born abroad to Malaysian mothers.",
+      "fr": "La délégation a indiqué que la Constitution fédérale avait été modifiée en 2025 pour accorder la citoyenneté aux enfants nés à l'étranger de mères malaisiennes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "072",
+   "slug": "botswana",
+   "name": {
+    "en": "Botswana",
+    "fr": "Botswana"
+   },
+   "status": "reformed",
+   "year": 1992,
+   "law": "Citizenship Act (after Unity Dow, 1992)",
+   "rule": {
+    "en": "Courts struck down the rule that barred children from taking nationality from their mothers.",
+    "fr": "Les tribunaux ont annulé la règle empêchant les enfants de recevoir la nationalité de leur mère."
+   },
+   "actors": [
+    {
+     "n": "Unity Dow",
+     "r": {
+      "en": "A Motswana lawyer who challenged the 1984 Citizenship Act on behalf of her own children and won.",
+      "fr": "Juriste du Botswana qui a contesté la loi de 1984 pour ses propres enfants, et a gagné."
+     },
+     "s": "bwDow"
+    }
+   ],
+   "src": [
+    "bwDow"
+   ],
+   "asOf": "1992"
+  },
+  {
+   "id": "144",
+   "slug": "sri-lanka",
+   "name": {
+    "en": "Sri Lanka",
+    "fr": "Sri Lanka"
+   },
+   "status": "reformed",
+   "year": 2003,
+   "law": "Nationality law reform (2003)",
+   "actors": [],
+   "src": [
+    "unhcr26",
+    "unhcrInfo"
+   ],
+   "asOf": "2003"
+  },
+  {
+   "id": "818",
+   "slug": "egypt",
+   "name": {
+    "en": "Egypt",
+    "fr": "Égypte"
+   },
+   "status": "reformed",
+   "year": 2004,
+   "law": "Law No. 154 of 2004",
+   "rule": {
+    "en": "The 2004 reform added \"or a mother\" to descent. Children born before 2004 had to apply, and HRW reports the Interior Ministry regularly refused such requests.",
+    "fr": "La réforme de 2004 a ajouté « ou d'une mère ». Les enfants nés avant 2004 devaient déposer une demande, que le ministère de l'Intérieur refusait souvent selon HRW."
+   },
+   "reform": {
+    "en": "Gaps remained: children of Palestinian fathers were long excluded, and the state has since stripped some people of nationality.",
+    "fr": "Des lacunes subsistent : les enfants de pères palestiniens ont longtemps été exclus, et l'État a depuis retiré la nationalité à certaines personnes."
+   },
+   "actors": [
+    {
+     "n": {
+      "en": "Egyptian human rights and children's rights groups",
+      "fr": "Associations égyptiennes de défense des droits humains et de l'enfant"
+     },
+     "r": {
+      "en": "Ran a civil-society campaign with protests, media work and constitutional arguments.",
+      "fr": "Ont mené une campagne citoyenne : manifestations, médias et arguments constitutionnels."
+     },
+     "s": "egFMR"
+    }
+   ],
+   "src": [
+    "egFMR",
+    "egHRW"
+   ],
+   "asOf": "2004"
+  },
+  {
+   "id": "012",
+   "slug": "algeria",
+   "name": {
+    "en": "Algeria",
+    "fr": "Algérie"
+   },
+   "status": "reformed",
+   "year": 2005,
+   "law": "Ordinance No. 05-01 of 27 February 2005 (art. 6)",
+   "rule": {
+    "en": "Article 6 now reads: a child born to an Algerian father or an Algerian mother is Algerian. Reformed the same day as the Family Code.",
+    "fr": "L'article 6 dispose désormais : est algérien l'enfant né de père algérien ou de mère algérienne. Réforme adoptée le même jour que celle du Code de la famille."
+   },
+   "actors": [],
+   "src": [
+    "dzLaw",
+    "unhcrInfo"
+   ],
+   "asOf": "2005"
+  },
+  {
+   "id": "360",
+   "slug": "indonesia",
+   "name": {
+    "en": "Indonesia",
+    "fr": "Indonésie"
+   },
+   "status": "reformed",
+   "year": 2006,
+   "law": "Law No. 12 of 2006",
+   "rule": {
+    "en": "Children of Indonesian mothers became citizens, with limited dual nationality until 18.",
+    "fr": "Les enfants de mères indonésiennes sont devenus citoyens, avec une double nationalité limitée jusqu'à 18 ans."
+   },
+   "actors": [
+    {
+     "n": "APAB and KPC Melati",
+     "r": {
+      "en": "Alliances of women in mixed marriages (APAB formed 2002) lobbied for the 2006 law.",
+      "fr": "Des alliances de femmes en couples binationaux (APAB, créée en 2002) ont porté la loi de 2006."
+     },
+     "s": "idJP"
+    }
+   ],
+   "src": [
+    "idJP",
+    "unhcrInfo"
+   ],
+   "asOf": "2006"
+  },
+  {
+   "id": "504",
+   "slug": "morocco",
+   "name": {
+    "en": "Morocco",
+    "fr": "Maroc"
+   },
+   "status": "reformed",
+   "year": 2007,
+   "law": "Nationality Code reform (2007)",
+   "rule": {
+    "en": "Moroccan women gained the right to pass nationality to their children, after the 2004 Family Code reform.",
+    "fr": "Les Marocaines ont obtenu le droit de transmettre leur nationalité à leurs enfants, après la réforme du Code de la famille de 2004."
+   },
+   "actors": [
+    {
+     "n": {
+      "en": "ADFM and a network of 33 associations",
+      "fr": "L'ADFM et un réseau de 33 associations"
+     },
+     "r": {
+      "en": "The Democratic Association of Moroccan Women led advocacy; 33 rights groups sent a memorandum in November 2006.",
+      "fr": "L'ADFM a mené le plaidoyer ; 33 associations ont adressé un mémorandum en novembre 2006."
+     },
+     "s": "maFH"
+    }
+   ],
+   "src": [
+    "maFH",
+    "maVE"
+   ],
+   "asOf": "2007"
+  },
+  {
+   "id": "050",
+   "slug": "bangladesh",
+   "name": {
+    "en": "Bangladesh",
+    "fr": "Bangladesh"
+   },
+   "status": "reformed",
+   "year": 2009,
+   "law": "Citizenship law reform (2009)",
+   "actors": [],
+   "src": [
+    "unhcrInfo"
+   ],
+   "asOf": "2009"
+  },
+  {
+   "id": "716",
+   "slug": "zimbabwe",
+   "name": {
+    "en": "Zimbabwe",
+    "fr": "Zimbabwe"
+   },
+   "status": "reformed",
+   "year": 2009,
+   "law": "Reform listed by UNHCR (2009)",
+   "actors": [],
+   "src": [
+    "unhcrInfo"
+   ],
+   "asOf": "2009"
+  },
+  {
+   "id": "404",
+   "slug": "kenya",
+   "name": {
+    "en": "Kenya",
+    "fr": "Kenya"
+   },
+   "status": "reformed",
+   "year": 2010,
+   "law": "Constitution of Kenya 2010, art. 14",
+   "rule": {
+    "en": "Citizenship by descent from either parent, applied retroactively.",
+    "fr": "Citoyenneté par filiation de l'un ou l'autre parent, avec effet rétroactif."
+   },
+   "actors": [
+    {
+     "n": {
+      "en": "FIDA Kenya and the women's movement",
+      "fr": "FIDA Kenya et le mouvement des femmes"
+     },
+     "r": {
+      "en": "Worked through the constitutional review to secure equality provisions.",
+      "fr": "Ont pesé sur la révision constitutionnelle pour obtenir l'égalité."
+     },
+     "s": "keFIDA"
+    }
+   ],
+   "src": [
+    "keFIDA",
+    "unhcr26"
+   ],
+   "asOf": "2010"
+  },
+  {
+   "id": "788",
+   "slug": "tunisia",
+   "name": {
+    "en": "Tunisia",
+    "fr": "Tunisie"
+   },
+   "status": "reformed",
+   "year": 2010,
+   "law": "Nationality Code (remaining gaps closed 2010)",
+   "actors": [],
+   "src": [
+    "unhcr26",
+    "gcenrMena"
+   ],
+   "asOf": "2010"
+  },
+  {
+   "id": "887",
+   "slug": "yemen",
+   "name": {
+    "en": "Yemen",
+    "fr": "Yémen"
+   },
+   "status": "reformed",
+   "year": 2010,
+   "law": "Nationality Law amended 2010",
+   "reform": {
+    "en": "Equal for mothers who are nationals by birth; the law is silent on naturalised mothers.",
+    "fr": "Égalité pour les mères nationales de naissance ; la loi ne dit rien des mères naturalisées."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26"
+   ],
+   "asOf": "2010",
+   "other": [
+    "nat"
+   ],
+   "oth": {
+    "en": "The law is silent on naturalised mothers; a naturalised father may confer nationality if the children live with him in Yemen.",
+    "fr": "La loi ne dit rien des mères naturalisées ; un père naturalisé transmet sa nationalité si les enfants vivent avec lui au Yémen."
+   }
+  },
+  {
+   "id": "686",
+   "slug": "senegal",
+   "name": {
+    "en": "Senegal",
+    "fr": "Sénégal"
+   },
+   "status": "reformed",
+   "year": 2013,
+   "law": "Law No. 2013-05",
+   "rule": {
+    "en": "Women can pass nationality to children and spouses on the same terms as men.",
+    "fr": "Les femmes transmettent leur nationalité aux enfants et au conjoint comme les hommes."
+   },
+   "actors": [
+    {
+     "n": {
+      "en": "Aminata Touré (then Minister of Justice)",
+      "fr": "Aminata Touré (alors ministre de la Justice)"
+     },
+     "r": {
+      "en": "Introduced the 2013 bill as Minister of Justice.",
+      "fr": "A présenté le projet de loi de 2013 en tant que ministre de la Justice."
+     },
+     "s": "snAN"
+    }
+   ],
+   "src": [
+    "snUPR",
+    "snAN",
+    "unhcrInfo"
+   ],
+   "asOf": "2013"
+  },
+  {
+   "id": "740",
+   "slug": "suriname",
+   "name": {
+    "en": "Suriname",
+    "fr": "Suriname"
+   },
+   "status": "reformed",
+   "year": 2014,
+   "law": "Nationality law amended July 2014",
+   "actors": [],
+   "src": [
+    "unhcr26"
+   ],
+   "asOf": "2014"
+  },
+  {
+   "id": "450",
+   "slug": "madagascar",
+   "name": {
+    "en": "Madagascar",
+    "fr": "Madagascar"
+   },
+   "status": "reformed",
+   "year": 2017,
+   "law": "Nationality Code amendment, 25 January 2017",
+   "rule": {
+    "en": "Mothers confer nationality on biological children on an equal basis; adopted children are still treated unequally.",
+    "fr": "Les mères transmettent leur nationalité à leurs enfants biologiques à égalité ; l'adoption reste inégalitaire."
+   },
+   "actors": [
+    {
+     "n": "Focus Development Association",
+     "r": {
+      "en": "Led a coalition of civil society and affected families from 2011, with Equal Rights Trust, UNHCR and GCENR.",
+      "fr": "A mené dès 2011 une coalition d'associations et de familles concernées, avec Equal Rights Trust, le HCR et la GCENR."
+     },
+     "s": "mgWRC"
+    }
+   ],
+   "src": [
+    "mgWRC",
+    "unhcr26"
+   ],
+   "asOf": "2017",
+   "other": [
+    "adopt"
+   ],
+   "oth": {
+    "en": "Only a father can confer nationality on an adopted child.",
+    "fr": "Seul le père peut transmettre sa nationalité à un enfant adopté."
+   }
+  },
+  {
+   "id": "694",
+   "slug": "sierra-leone",
+   "name": {
+    "en": "Sierra Leone",
+    "fr": "Sierra Leone"
+   },
+   "status": "reformed",
+   "year": 2017,
+   "law": "Citizenship (Amendment) Act 2017",
+   "rule": {
+    "en": "Mothers can pass nationality to children born abroad, which had been reserved for fathers.",
+    "fr": "Les mères transmettent leur nationalité aux enfants nés à l'étranger, droit jusque-là réservé aux pères."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26"
+   ],
+   "asOf": "2017"
+  },
+  {
+   "id": "430",
+   "slug": "liberia",
+   "name": {
+    "en": "Liberia",
+    "fr": "Liberia"
+   },
+   "status": "reformed",
+   "year": 2022,
+   "law": "Aliens and Nationality Law, amended 2022",
+   "rule": {
+    "en": "Liberian mothers can pass citizenship to children born abroad; dual citizenship allowed.",
+    "fr": "Les mères libériennes transmettent leur nationalité aux enfants nés à l'étranger ; la double nationalité est permise."
+   },
+   "actors": [
+    {
+     "n": {
+      "en": "ALCOD and the Liberian diaspora",
+      "fr": "ALCOD et la diaspora libérienne"
+     },
+     "r": {
+      "en": "The All-Liberian Conference on Dual Citizenship and women's rights groups campaigned for years before the 2022 amendment.",
+      "fr": "La conférence ALCOD et des groupes de défense des droits des femmes ont fait campagne pendant des années."
+     },
+     "s": "lrFPA"
+    }
+   ],
+   "src": [
+    "lrUNHCR",
+    "lrFPA"
+   ],
+   "asOf": "2022"
+  },
+  {
+   "id": "586",
+   "slug": "pakistan",
+   "name": {
+    "en": "Pakistan",
+    "fr": "Pakistan"
+   },
+   "status": "reformed",
+   "year": 2026,
+   "law": "Citizenship Act amended 2000; Pakistan Citizenship (Amendment) Act 2026",
+   "rule": {
+    "en": "The 2026 Act confirms that the 2000 equality reform applies retroactively, including to people born before 2000.",
+    "fr": "La loi de 2026 confirme que la réforme d'égalité de 2000 s'applique rétroactivement, y compris aux personnes nées avant 2000."
+   },
+   "actors": [
+    {
+     "n": {
+      "en": "Imkaan Welfare Organisation and SDCC-Asia Pacific",
+      "fr": "Imkaan Welfare Organisation et SDCC-Asie-Pacifique"
+     },
+     "r": {
+      "en": "Advocated for the retroactive fix with GAtES, UNHCR, UN Women and GCENR.",
+      "fr": "Ont plaidé pour la rétroactivité avec GAtES, le HCR, ONU Femmes et la GCENR."
+     },
+     "s": "pkGCENR"
+    }
+   ],
+   "src": [
+    "pkGCENR"
+   ],
+   "asOf": "2026-04"
+  },
+  {
+   "id": "480",
+   "slug": "mauritius",
+   "name": {
+    "en": "Mauritius",
+    "fr": "Maurice"
+   },
+   "status": "other",
+   "other": [
+    "adopt"
+   ],
+   "law": "Citizenship Act, s. 3",
+   "mk": [
+    57.55,
+    -20.25
+   ],
+   "oth": {
+    "en": "A woman can confer nationality on an adopted child only as a single parent; in joint adoption only the father can.",
+    "fr": "Une femme ne transmet sa nationalité à un enfant adopté qu'en adoptant seule ; en cas d'adoption conjointe, seul le père le peut."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26"
+   ],
+   "asOf": "2026-03"
+  },
+  {
+   "id": "214",
+   "slug": "dominican-republic",
+   "name": {
+    "en": "Dominican Republic",
+    "fr": "République dominicaine"
+   },
+   "status": "other",
+   "other": [
+    "nat"
+   ],
+   "law": "Naturalization Law No. 1683 of 1948, art. 4",
+   "oth": {
+    "en": "A naturalised mother passes on nationality only if the father has not recognised the child or she has custody; a naturalised father only needs to recognise paternity.",
+    "fr": "Une mère naturalisée ne transmet sa nationalité que si le père n'a pas reconnu l'enfant ou si elle en a la garde ; un père naturalisé doit seulement reconnaître la paternité."
+   },
+   "actors": [],
+   "src": [
+    "unhcr26"
+   ],
+   "asOf": "2026-03"
+  }
+ ]
+}

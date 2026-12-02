@@ -1,0 +1,217 @@
+{
+"groups": [
+{
+"id": "camp",
+"t": {
+"en": "Campaigns and movements",
+"fr": "Campagnes et mouvements",
+"es": "Campañas y movimientos",
+"ar": "حملات وحركات",
+"ko": "캠페인·운동"
+},
+"items": [
+{
+"n": "Global Campaign for Equal Nationality Rights",
+"u": "https://equalnationalityrights.org/",
+"d": {
+"en": "Global coalition working to end gender discrimination in nationality laws, with country-level legal data.",
+"fr": "Coalition mondiale contre les discriminations de genre dans les lois sur la nationalité, avec des données juridiques par pays.",
+"es": "Coalición mundial contra la discriminación de género en las leyes de nacionalidad, con datos jurídicos por país.",
+"ar": "تحالف عالمي لإنهاء التمييز بين الجنسين في قوانين الجنسية، مع بيانات قانونية لكل بلد.",
+"ko": "국적법 속 성차별 철폐를 위한 국제 연대. 국가별 법률 정보를 제공합니다."
+}
+},
+{
+"n": "Global Movement Against Statelessness",
+"u": "https://www.againststatelessness.com/",
+"d": {
+"en": "A movement led by people directly affected by statelessness and discriminatory nationality laws.",
+"fr": "Un mouvement mené par des personnes directement touchées par l'apatridie et les lois discriminatoires.",
+"es": "Un movimiento liderado por personas directamente afectadas por la apatridia y las leyes discriminatorias.",
+"ar": "حركة يقودها أشخاص متأثرون مباشرةً بانعدام الجنسية وبقوانين الجنسية التمييزية.",
+"ko": "무국적과 차별적 국적법을 직접 겪은 당사자들이 이끄는 운동입니다."
+}
+},
+{
+"n": "Equality Now",
+"u": "https://equalitynow.org/nationality/",
+"d": {
+"en": "Women's rights organisation campaigning against sex-discriminatory nationality laws.",
+"fr": "Organisation de défense des droits des femmes qui fait campagne contre les lois sur la nationalité discriminatoires.",
+"es": "Organización de derechos de las mujeres que lucha contra las leyes de nacionalidad discriminatorias.",
+"ar": "منظمة لحقوق المرأة تناهض قوانين الجنسية التمييزية على أساس الجنس.",
+"ko": "성차별적 국적법 개정을 촉구하는 여성인권 단체입니다."
+}
+}
+]
+},
+{
+"id": "voice",
+"t": {
+"en": "In their own words",
+"fr": "Dans leurs propres mots",
+"es": "En sus propias palabras",
+"ar": "بكلماتهم",
+"ko": "당사자의 목소리"
+},
+"items": [
+{
+"n": "Global Voices · Statelessness Spotlight",
+"u": "https://globalvoices.org/special/statelessness-spotlight/",
+"d": {
+"en": "Stories by people directly affected, produced with the Global Movement Against Statelessness.",
+"fr": "Récits de personnes directement concernées, réalisés avec le Global Movement Against Statelessness.",
+"es": "Relatos de personas directamente afectadas, en colaboración con el Global Movement Against Statelessness.",
+"ar": "قصص يرويها أشخاص متأثرون مباشرة، بالتعاون مع الحركة العالمية لمناهضة انعدام الجنسية.",
+"ko": "무국적을 직접 겪은 사람들이 쓴 이야기. Global Movement Against Statelessness와 함께 만들었습니다."
+}
+},
+{
+"n": "Neha Gurung (UNHCR interview)",
+"u": "https://www.unhcr.org/node/26653",
+"d": {
+"en": "A Nepali lawyer who won her own citizenship case talks about reform.",
+"fr": "Une avocate népalaise, qui a gagné sa propre affaire de citoyenneté, parle de la réforme.",
+"es": "Una abogada nepalí que ganó su propio caso de ciudadanía habla de la reforma.",
+"ar": "محامية نيبالية كسبت قضية جنسيتها تتحدث عن الإصلاح.",
+"ko": "자신의 시민권 소송에서 승소한 네팔 변호사가 개혁을 이야기합니다."
+}
+},
+{
+"n": "Nirinasoa Clarisse Hamed (GCENR)",
+"u": "https://www.equalnationalityrights.org/?p=261453",
+"d": {
+"en": "A mother in Madagascar reflects on the 2017 reform.",
+"fr": "Une mère malgache revient sur la réforme de 2017.",
+"es": "Una madre de Madagascar reflexiona sobre la reforma de 2017.",
+"ar": "أم من مدغشقر تتأمل إصلاح 2017.",
+"ko": "마다가스카르의 한 어머니가 2017년 개혁을 돌아봅니다."
+}
+}
+]
+},
+{
+"id": "net",
+"t": {
+"en": "Research and civil society",
+"fr": "Recherche et société civile",
+"es": "Investigación y sociedad civil",
+"ar": "البحث والمجتمع المدني",
+"ko": "연구·시민사회"
+},
+"items": [
+{
+"n": "Institute on Statelessness and Inclusion",
+"u": "https://www.institutesi.org/",
+"d": {
+"en": "Human rights organisation dedicated to the right to a nationality; reports and UN advocacy briefings.",
+"fr": "Organisation dédiée au droit à une nationalité ; rapports et notes de plaidoyer auprès de l'ONU.",
+"es": "Organización dedicada al derecho a una nacionalidad; informes y notas de incidencia ante la ONU.",
+"ar": "منظمة حقوقية مكرّسة للحق في الجنسية؛ تقارير وموجزات مناصرة لدى الأمم المتحدة.",
+"ko": "국적에 대한 권리를 전문으로 다루는 인권 단체. 보고서와 유엔 옹호 자료를 제공합니다."
+}
+},
+{
+"n": "European Network on Statelessness",
+"u": "https://www.statelessness.eu/",
+"d": {
+"en": "Civil society alliance working on statelessness in Europe.",
+"fr": "Alliance de la société civile contre l'apatridie en Europe.",
+"es": "Alianza de la sociedad civil sobre la apatridia en Europa.",
+"ar": "تحالف للمجتمع المدني يعمل على قضايا انعدام الجنسية في أوروبا.",
+"ko": "유럽의 무국적 문제를 다루는 시민사회 연대입니다."
+}
+},
+{
+"n": "Citizenship Rights in Africa Initiative",
+"u": "https://citizenshiprightsafrica.org/",
+"d": {
+"en": "News, laws and court cases on citizenship and statelessness across Africa.",
+"fr": "Actualités, lois et jurisprudence sur la nationalité et l'apatridie en Afrique.",
+"es": "Noticias, leyes y jurisprudencia sobre ciudadanía y apatridia en África.",
+"ar": "أخبار وقوانين وأحكام قضائية حول الجنسية وانعدامها في أفريقيا.",
+"ko": "아프리카 각국의 국적·무국적 관련 소식과 법률, 판례를 모았습니다."
+}
+},
+{
+"n": "Peter McMullin Centre on Statelessness",
+"u": "https://law.unimelb.edu.au/centres/statelessness",
+"d": {
+"en": "University research centre with factsheets and a case-law database.",
+"fr": "Centre de recherche universitaire : fiches thématiques et base de jurisprudence.",
+"es": "Centro de investigación universitario con fichas temáticas y base de jurisprudencia.",
+"ar": "مركز بحثي جامعي يقدّم صحائف وقائع وقاعدة بيانات للأحكام القضائية.",
+"ko": "무국적 연구 센터. 주제별 자료와 판례 데이터베이스를 제공합니다."
+}
+}
+]
+},
+{
+"id": "law",
+"t": {
+"en": "Laws, data and the UN",
+"fr": "Lois, données et ONU",
+"es": "Leyes, datos y ONU",
+"ar": "القوانين والبيانات والأمم المتحدة",
+"ko": "법률·데이터·유엔"
+},
+"items": [
+{
+"n": "GLOBALCIT",
+"u": "https://globalcit.eu/",
+"d": {
+"en": "Global Citizenship Observatory: nationality law databases and country profiles.",
+"fr": "Observatoire mondial de la citoyenneté : bases de lois sur la nationalité et profils pays.",
+"es": "Observatorio mundial de la ciudadanía: bases de leyes de nacionalidad y perfiles de país.",
+"ar": "المرصد العالمي للمواطنة: قواعد بيانات لقوانين الجنسية وملفات قُطرية.",
+"ko": "세계 시민권 관측소. 각국 국적법 데이터베이스와 국가 개요를 제공합니다."
+}
+},
+{
+"n": "Refworld (UNHCR)",
+"u": "https://www.refworld.org/",
+"d": {
+"en": "UNHCR's database of national laws, court decisions and legal guidance.",
+"fr": "Base du HCR : lois nationales, décisions de justice et orientations juridiques.",
+"es": "Base de ACNUR con leyes nacionales, decisiones judiciales y orientación jurídica.",
+"ar": "قاعدة بيانات المفوضية للقوانين الوطنية والأحكام القضائية والإرشادات القانونية.",
+"ko": "UNHCR의 각국 법령·판결·법률 지침 데이터베이스입니다."
+}
+},
+{
+"n": "UNHCR · Ending statelessness",
+"u": "https://www.unhcr.org/ending-statelessness",
+"d": {
+"en": "UNHCR's overview of statelessness, the Global Action Plan and data.",
+"fr": "Présentation du HCR sur l'apatridie, le Plan d'action mondial et les données.",
+"es": "Panorama de ACNUR sobre la apatridia, el Plan de Acción Mundial y los datos.",
+"ar": "عرض المفوضية لقضية انعدام الجنسية وخطة العمل العالمية والبيانات.",
+"ko": "UNHCR의 무국적 개요, 글로벌 행동계획, 관련 통계를 볼 수 있습니다."
+}
+},
+{
+"n": "Global Alliance to End Statelessness",
+"u": "https://statelessnessalliance.org/",
+"d": {
+"en": "Multi-stakeholder platform hosted by UNHCR, launched in 2024.",
+"fr": "Plateforme multipartite hébergée par le HCR, lancée en 2024.",
+"es": "Plataforma de múltiples actores alojada por ACNUR, lanzada en 2024.",
+"ar": "منصة متعددة الأطراف تستضيفها المفوضية، أُطلقت عام 2024.",
+"ko": "UNHCR가 주관하는 다자 협력 플랫폼으로, 2024년 출범했습니다."
+}
+},
+{
+"n": "UN Human Rights · UPR documentation by country",
+"u": "https://www.ohchr.org/en/hr-bodies/upr/documentation",
+"d": {
+"en": "Universal Periodic Review documents and recommendations for every UN member state.",
+"fr": "Documents et recommandations de l'Examen périodique universel pour chaque État membre.",
+"es": "Documentos y recomendaciones del Examen Periódico Universal de cada Estado miembro.",
+"ar": "وثائق وتوصيات الاستعراض الدوري الشامل لكل دولة عضو.",
+"ko": "유엔 모든 회원국의 국가별 정례인권검토(UPR) 문서와 권고입니다."
+}
+}
+]
+}
+]
+}

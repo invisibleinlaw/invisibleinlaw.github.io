@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invisible in Law</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE  serious advocacy for a UN roundtable: calm, exact, humane; no pity imagery
+   IDEA   a civil register with blanks: countries where a mother's line is not recorded stand out in stamp-ink magenta
+   PICTURE one equal-area world map, coloured by how far mothers are written out; click opens the country's file
+   COLOUR white paper, near-black ink, magenta ramp for the 24, green for reforms
+   TYPE   Public Sans (civic, plain) in four sizes
+   LAYOUT title + figures band, then map with the country file beside it (stacked below 980px), reform timeline, register table, method */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121016);--ink:light-dark(#17151c,#f1eef5);--mut:light-dark(#5d5866,#b3adbb);--line:light-dark(#e3dfe8,#2f2a36);--land:light-dark(#e8e5ec,#2a2631);--panel:light-dark(#f7f5f9,#1b1820);--t1:light-dark(#6d0f3a,#ff5b97);--t2:light-dark(#b8336a,#cf4b82);--t3:light-dark(#dc6c9e,#8a3a60);--ok:light-dark(#1d7f6a,#3cc4a0);--okbg:light-dark(#e3f3ee,#173129);--acc:light-dark(#b8336a,#ff7fb0);--oth:light-dark(#3f5aa6,#86a1f2)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Public Sans","Noto Sans KR","Noto Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc)}
+.band{padding:clamp(32px,4.5vw,72px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{border-bottom:1px solid var(--line);padding-bottom:32px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.15;letter-spacing:-.015em;margin:0 0 14px;text-wrap:balance}
+h3{font-size:17px;line-height:1.3;margin:26px 0 8px}
+.sub{font-size:clamp(17px,2vw,21px);line-height:1.35;color:var(--mut);margin:10px 0 0;font-weight:500;text-wrap:balance}
+.lede{font-size:19px;max-width:46em;margin:18px 0 0;text-wrap:pretty}
+.trn{font-size:14px;color:var(--mut);margin:12px 0 0}
+.trn:empty{display:none}
+.lang{display:flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:24px;padding:3px}
+.lang button{font:600 15px "Public Sans",sans-serif;border:0;background:none;color:var(--ink);padding:10px 16px;border-radius:999px;cursor:pointer;min-height:44px}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,[tabindex]:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr));gap:20px 16px;margin-top:30px}
+.fg{border-top:3px solid var(--c,var(--ink));padding-top:12px}
+.fg b{display:block;font-size:clamp(28px,3.4vw,38px);line-height:1.1;font-variant-numeric:tabular-nums}
+.fg span{display:block;margin-top:6px;font-size:14px;line-height:1.45;color:var(--mut)}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 390px;grid-template-areas:"map file" "tl file";gap:40px 36px;align-items:start}
+.m-map{grid-area:map}.m-tl{grid-area:tl}.file{grid-area:file}
+@media(max-width:980px){.main{grid-template-columns:minmax(0,1fr);grid-template-areas:"map" "file" "tl"}}
+.views{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.views button{font:600 14px "Public Sans",sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:8px 14px;min-height:40px;cursor:pointer}
+.views button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.m-tl h2{font-size:clamp(22px,2.6vw,28px);margin-top:4px}
+.m-tl p{margin:0;max-width:44em}
+.shades{margin-top:22px;padding:18px 20px;border:1px solid var(--line);border-radius:10px}
+.shades h3{margin:0 0 4px;font-size:16px}
+.shades ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+.shades li{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.5}
+.shades li .sw{margin-top:4px}
+.shades .note{margin-top:8px}
+.ack{font-size:13px;line-height:1.55;color:var(--mut);margin:14px 0 0;padding-top:12px;border-top:1px solid color-mix(in srgb,var(--ok) 30%,transparent)}
+.act a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--ok);text-underline-offset:3px;text-decoration-thickness:2px}
+.act a:hover{color:var(--ok)}
+.act a span{font-weight:400;font-size:13px;margin-inline-start:4px;color:var(--ok)}
+.lg{font-size:13px;font-weight:600;color:var(--mut);margin:20px 0 0}
+.legend{margin-top:8px!important}
+.views{align-items:center}
+.find{margin-inline-start:auto;font:16px "Public Sans",sans-serif;padding:8px 12px;border:1px solid var(--mut);border-radius:8px;background:var(--bg);color:var(--ink);min-height:40px;width:13em}
+.lbl{font:700 13px "Public Sans",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.dec{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:14px;align-items:start;border-bottom:1px solid var(--line);padding:14px 0}
+.dec b{font-size:15px;color:var(--mut);font-variant-numeric:tabular-nums;padding-top:7px}
+.pill em{font-style:normal;font-weight:700;font-variant-numeric:tabular-nums}
+th.so{cursor:pointer;user-select:none}
+th.so::after{content:" ↕";color:var(--line)}
+th[aria-sort=ascending]::after{content:" ↑";color:var(--ink)}
+th[aria-sort=descending]::after{content:" ↓";color:var(--ink)}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:18px}
+@media(max-width:900px){.res{grid-template-columns:minmax(0,1fr)}}
+.res h3{margin:0 0 10px;font-size:15px;color:var(--mut)}
+.res ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.res li{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--bg)}
+.res a{font-weight:700;color:var(--ink);text-decoration:none}
+.res a:hover{color:var(--acc);text-decoration:underline}
+.res a span{color:var(--acc);font-weight:400;margin-inline-start:4px}
+.res p{margin:6px 0 0;font-size:14px;line-height:1.5;color:var(--mut)}
+@media(min-width:981px){.file{max-height:calc(100vh - 32px);overflow-y:auto;overscroll-behavior:contain}}
+@media(max-width:600px){.fig{aspect-ratio:1.25/1!important}.figs{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}.fg:nth-child(3),.fg:nth-child(4){display:none}.fg{padding-top:8px}.fg b{font-size:24px}.fg span{font-size:12px;line-height:1.4}.lede{font-size:17px}.legend{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px!important}.legend button{width:100%;font-size:13px;padding:6px 10px;min-height:40px}.find{width:100%;margin-inline-start:0}.dec{grid-template-columns:minmax(0,1fr);gap:8px}.dec b{padding-top:0}header.band{padding-top:24px;padding-bottom:24px}}
+.mode{display:inline-flex;border:1px solid var(--line);border-radius:10px;padding:3px;margin-bottom:12px;flex-wrap:wrap}
+.mode button{font:600 14px "Public Sans",sans-serif;border:0;background:none;color:var(--ink);padding:8px 14px;border-radius:8px;min-height:40px;cursor:pointer}
+.mode button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.box{border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-top:22px;background:var(--bg)}
+.box h3{margin:0 0 8px}
+.ob{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px;line-height:1.45}
+.ob li{display:flex;gap:10px;align-items:flex-start}
+.ob i{flex:none;width:18px;height:18px;border-radius:50%;margin-top:2px;display:grid;place-items:center;font-style:normal;font-size:12px;font-weight:700;color:#fff}
+.ob i.y{background:var(--ok)}.ob i.n{background:var(--t2)}.ob i.w{background:#b07a12}
+.un ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}.un li b{display:block;font-size:13px;letter-spacing:.02em;color:var(--mut,#666);margin-bottom:3px}.un .sl{font-size:13px;white-space:nowrap}.un .note{margin-top:12px}
+.lk{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;font-size:14px}
+.help{background:var(--panel);font-size:14px;line-height:1.55}
+.help p{margin:0}
+.fx{margin-top:8px}
+@media(max-width:800px){.fx{grid-template-columns:minmax(0,1fr)}}
+.fx h3{margin:0 0 8px;font-size:15px}
+.fx ul{margin:0;padding-inline-start:18px;font-size:14px}
+.fx li{margin-bottom:6px}
+.sn{display:block}
+.sn+.sn{margin-top:.45em}
+.act b.sn{margin-bottom:2px}
+[dir=rtl] .tip{direction:rtl}
+:lang(ko) body,html:lang(ko){word-break:keep-all}
+.fig{position:relative;aspect-ratio:2.05/1;width:100%;direction:ltr;border-radius:8px;overflow:hidden}
+#map{touch-action:pan-y;cursor:grab}
+#map.zoomed{touch-action:none}
+#map.drag{cursor:grabbing}
+.zb{position:absolute;top:8px;right:8px;display:flex;flex-direction:column;gap:6px;z-index:1}
+.zb button{width:40px;height:40px;font:700 20px "Public Sans",sans-serif;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);cursor:pointer;line-height:1}
+.zb button.rs{font-size:15px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.cty{stroke:var(--bg);stroke-width:.5;vector-effect:non-scaling-stroke;transition:opacity .15s}
+.cty.on{cursor:pointer}
+.cty.on:hover,.cty.sel{stroke:var(--ink);stroke-width:1.4}
+.mk{stroke:var(--bg);stroke-width:1.5;vector-effect:non-scaling-stroke;cursor:pointer}
+.mk.sel{stroke:var(--ink);stroke-width:2}
+.dim{opacity:.18}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:14px;padding:6px 10px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-130%);display:none;z-index:2}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0;padding:0;list-style:none}
+.legend button{display:flex;align-items:center;gap:8px;font:500 14px "Public Sans",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;text-align:start}
+.legend button[aria-pressed=false]{opacity:.45}
+.sw{width:14px;height:14px;border-radius:3px;flex:none;background:var(--c)}
+.sw.hatch{background:repeating-linear-gradient(45deg,var(--t2) 0 3px,var(--bg) 3px 6px);outline:1px solid var(--t2)}
+.sw.ring{background:var(--t2);outline:2px dashed var(--ink);outline-offset:1px}
+.note{font-size:14px;line-height:1.55;color:var(--mut);margin:16px 0 0}
+.file{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:26px 24px;position:sticky;top:16px}
+@media(max-width:980px){.file{position:static}}
+.file h2{margin:14px 0 6px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.law{font-size:14px;line-height:1.5;color:var(--mut);margin:6px 0 0}
+.file p{margin:0}
+.act{background:var(--okbg);border-radius:8px;padding:16px 18px;margin-top:26px}
+.act h3{margin:0 0 10px;color:var(--ok)}
+.act ul{margin:0;padding-inline-start:18px}
+.act li{margin:12px 0 0}
+.act li:first-child{margin-top:0}
+.gap{font-size:14px;color:var(--mut);margin:0}
+.src{font-size:13px;line-height:1.5;color:var(--mut);margin-top:24px;border-top:1px solid var(--line);padding-top:14px}
+.src ol{margin:8px 0 0;padding-inline-start:18px}
+.src li{margin:6px 0;overflow-wrap:anywhere}
+.tl{display:grid;gap:0;margin-top:22px;border-top:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:12px 0}
+.tr b{font-size:20px;font-variant-numeric:tabular-nums}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{font:500 14px "Public Sans",sans-serif;border:1px solid var(--c);color:var(--ink);background:var(--bg);border-radius:999px;padding:6px 12px;min-height:36px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.pill i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.alt{background:var(--panel);border-block:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.tools{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin:20px 0 24px}
+.tools input{font:16px "Public Sans",sans-serif;padding:10px 12px;border:1px solid var(--mut);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px;width:16em}
+.tools label{display:flex;align-items:center;gap:8px;font-size:15px;min-height:44px}
+.tools input[type=checkbox]{width:20px;height:20px;min-height:0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:start;font-size:13px;color:var(--mut);font-weight:600;border-bottom:2px solid var(--ink);padding:10px 16px 10px 0}
+td{border-bottom:1px solid var(--line);padding:16px 16px 16px 0;vertical-align:top;line-height:1.55}
+td:first-child{font-weight:700;white-space:nowrap}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--panel)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-inline-end:8px}
+.prin{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:28px;margin-top:20px}
+.prin div{border-top:2px solid var(--ink);padding-top:14px}
+.prin p{margin:8px 0 0;font-size:15px}
+.two p{margin:0 0 14px}
+footer{font-size:14px;color:var(--mut)}
+.srcall{columns:2 22em;column-gap:40px;font-size:14px;padding-inline-start:18px;margin:12px 0 28px}
+.srcall li{break-inside:avoid;margin-bottom:10px;line-height:1.5;overflow-wrap:anywhere}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:14px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:5px 0;padding-inline-start:7.5em;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mut);font-size:13px;font-weight:600}.fg b{font-size:28px}}
+@media(prefers-reduced-motion:reduce){.cty{transition:none}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+ <div class="top">
+  <div><h1 data-i="title">Invisible in Law</h1><p class="sub" data-i="sub">A world map of gender discrimination in nationality laws</p></div>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true" lang="en">EN</button><button type="button" data-l="fr" aria-pressed="false" lang="fr">FR</button><button type="button" data-l="es" aria-pressed="false" lang="es">ES</button><button type="button" data-l="ar" aria-pressed="false" lang="ar">عربي</button><button type="button" data-l="ko" aria-pressed="false" lang="ko">한국어</button></div>
+ </div>
+ <p class="lede" data-i="lede">In 24 countries a mother cannot pass her nationality to her child on the same terms as a father. Where the father cannot, the child can be left with no nationality at all. This map shows where that happens, and who is changing it.</p>
+ <div class="figs" id="figs"></div>
+</div></header>
+
+<section class="band"><div class="wrap main">
+ <div class="m-map">
+  <div class="mode" role="group" aria-label="Layer"><button type="button" data-m="kids" aria-pressed="true" data-i="mc">Children (24 countries)</button><button type="button" data-m="other" aria-pressed="false" data-i="mo">Other gaps</button></div>
+  <div class="views" role="group" aria-label="Map view"><button type="button" data-v="world" aria-pressed="true" data-i="vw">World</button><button type="button" data-v="mena" aria-pressed="false" data-i="vm">Africa and Middle East</button><button type="button" data-v="asia" aria-pressed="false" data-i="va">Asia and Pacific</button><input class="find" id="find" list="clist" type="search" placeholder="Find a country" aria-label="Find a country"><datalist id="clist"></datalist></div>
+  <div class="fig" id="fig"><svg id="map" role="img" aria-labelledby="maplab"><title id="maplab">World map of gender-discriminatory nationality laws</title></svg><div class="tip" id="tip"></div><div class="zb"><button type="button" id="zi" aria-label="Zoom in">+</button><button type="button" id="zo" aria-label="Zoom out">−</button><button type="button" id="zr" class="rs" aria-label="Reset">↺</button></div></div>
+  <p class="note" id="onote" hidden data-i="onote"></p>
+  <p class="lg" data-i="lg">Show on map (select to filter)</p>
+  <ul class="legend" id="legend"></ul>
+  <p class="note" data-i="mapnote">Select a country, a dot or a table row to see details. Drag to move the map; use + and −, pinch, or Ctrl + scroll to zoom.</p>
+  <div class="shades"><h3 data-i="sh">How the shades are assigned</h3><p class="note" data-i="sh0">We read how the UNHCR and UN Women Background Note 2026 describes each law, then grouped countries by when a mother can pass on her nationality.</p><ul><li><span class="sw" style="--c:var(--t1)"></span><span data-i="sh1">Never, or only in a single residual case (for example, a child born out of wedlock).</span></li><li><span class="sw" style="--c:var(--t2)"></span><span data-i="sh2">Only as a fallback, when the father is unknown, stateless or has not established filiation, or through a discretionary application.</span></li><li><span class="sw" style="--c:var(--t3)"></span><span data-i="sh3">Mothers generally can, but specific children are excluded, such as those born abroad or children of naturalised mothers.</span></li></ul><p class="note" data-i="sh4">This grouping is the project's own reading, not an official UNHCR classification.</p></div>
+ </div>
+ <aside class="file" id="file" aria-live="polite"></aside>
+ <div class="m-tl">
+  <h2 data-i="tlh">Laws change when people move them</h2>
+  <p data-i="tlp">Behind many of these years are mothers, lawyers and women's groups who organised. Reform is also not the end: some laws still leave gaps, and states can take nationality away.</p>
+  <div class="tl" id="tl"></div>
+ </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2 data-i="regh">Country by country</h2>
+ <div class="tools">
+  <input id="q" type="search" placeholder="Search a country" aria-label="Search a country">
+  <label><input type="checkbox" id="showref"> <span data-i="showref">Include reformed countries</span></label>
+ </div>
+ <div class="scroll"><table class="stack" id="reg"><thead><tr><th data-i="c1" class="so" data-k="name">Country</th><th data-i="c2" class="so" data-k="status">Current law</th><th data-i="c3">Reform status</th><th data-i="c4">Who is driving change</th><th data-i="c5" class="so" data-k="asOf">As of</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+ <h2 data-i="more">Learn more</h2>
+ <div class="res" id="res"></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+ <h3 data-i="srch">Sources</h3>
+ <ol class="srcall" id="srcall"></ol>
+ <div class="fx">
+  <div><h3 data-i="corr">Corrections</h3><p class="note" data-i="corrt">If you spot an error or have information to add, please email:</p><p class="note"><a href="mailto:sujung.park@graduateinstitute.ch">sujung.park@graduateinstitute.ch</a></p><p class="note" data-i="chk">All information was last checked on 2 December 2026.</p></div>
+ </div>
+ <p data-i="foot">Prototype by Sujung Park, Geneva Graduate Institute. Map data: Natural Earth via world-atlas.</p>
+</div></footer>
+
+<script src="vendor/d3-array.min.js"></script>
+<script src="vendor/d3-geo.min.js"></script>
+<script src="vendor/topojson-client.min.js"></script>
+<script>
+{
+const T={
+ en:{unh:"What UN reviews have said",unnone:"We have not yet found a UN review that discusses this issue.",unnoc:"Not a party to CEDAW, so the CEDAW Committee does not review it. It is still reviewed under the Universal Periodic Review.",unupr:"UPR country page",untb:"Treaty body documents",unn:"Most entries come from UN Geneva's summaries of public meetings. They record what was said in the room; the formal recommendations are in the treaty body documents linked below.",ub:{"CEDAW": "CEDAW Committee", "CEDAWngo": "CEDAW Committee, civil society briefing", "CRC": "Committee on the Rights of the Child", "CCPR": "Human Rights Committee", "CERD": "Committee on the Elimination of Racial Discrimination", "CMW": "Committee on Migrant Workers", "UPR": "Universal Periodic Review"},sh:"How the shades are assigned",sh0:"We read how the UNHCR and UN Women Background Note 2026 describes each law, then grouped countries by when a mother can pass on her nationality.",sh1:"Never, or only in a single residual case (for example, a child born out of wedlock).",sh2:"Only as a fallback, when the father is unknown, stateless or has not established filiation, or through a discretionary application.",sh3:"Mothers generally can, but specific children are excluded, such as those born abroad or children of naturalised mothers.",sh4:"This grouping is the project's own reading, not an official UNHCR classification.",ack:"Only people and groups documented in public sources appear here. Many more mothers, families, lawyers and local groups have worked for change without appearing in these records. We recognise and honour their work.",lnk:"Open source",sub:"A world map of gender discrimination in nationality laws",lg:"Show on map (select to filter)",find:"Find a country",more:"Learn more",ob:"International commitments",cedawR:"Party to CEDAW, with a reservation to Article 9(2) on children's nationality",cedawP:"Party to CEDAW, no reservation to Article 9",cedawN:"Not a party to CEDAW",s54y:"Party to the 1954 Convention on stateless persons",s54n:"Not a party to the 1954 Convention on stateless persons",s61y:"Party to the 1961 Convention on reducing statelessness",s61n:"Not a party to the 1961 Convention on reducing statelessness",prac:"In practice",scale:"How many people",oth:"Other discrimination (adoption, naturalisation)",law2:"Full legal text",upr:"UN human rights reviews",help:"Need individual advice?",helpt:"This map is not legal advice. UNHCR country offices and the organisations named here may be able to help. General information may not apply to individual cases.",mc:"Children (24 countries)",mo:"Other gaps",onote:"Shows discrimination affecting adopted children or children of naturalised parents (UNHCR 2026). Over 50 countries also discriminate against women in other ways, such as conferring nationality on a spouse; that list is not yet mapped.",ver:"Version history",dat:"Data",corr:"Corrections",chk:"All information was last checked on 2 December 2026.",corrt:"If you spot an error or have information to add, please email:",title:"Invisible in Law",lede:"In 24 countries a mother cannot pass her nationality to her child on the same terms as a father. Where the father cannot, the child can be left with no nationality at all. This map shows where that happens, and who is changing it.",mapnote:"Select a country, a dot or a table row to see details. Drag to move the map; use + and −, pinch, or Ctrl + scroll to zoom.",tlh:"Laws change when people move them",tlp:"Behind many of these years are mothers, lawyers and women's groups who organised. Reform is also not the end: some laws still leave gaps, and states can take nationality away.",regh:"Country by country",showref:"Include reformed countries",c1:"Country",c2:"Current law",c3:"Reform status",c4:"Who is driving change",c5:"As of",ph:"How this map is made",p1h:"Agency, not only harm",p1:"Where sources document mothers, lawyers or groups pushing for change, the country file shows who is acting, alongside the law.",p2h:"Do no harm",p2:"No photos and no stories of individual children. We name people only when they lead publicly under their own name in UN or campaign materials; where advocates may face reprisals, we cite the source, not the person.",p3h:"Every claim dated",p3:"Each file shows its sources and an as-of date. Baseline: UNHCR and UN Women Background Note 2026 (information as of March 2026), updated with later news up to 2 December 2026.",mh:"The three shades",m1:"The 24 countries follow the UNHCR and UN Women count. The three shades are this project's own reading of how each law is described, not an official classification. Darkest: mothers cannot confer nationality, or only in a residual case. Middle: a mother's nationality counts only as a fallback (father unknown, stateless or absent) or through a discretionary application. Lightest: discrimination hits specific children, such as those born abroad or to married mothers.",m2:"Grey does not mean equal: many countries still discriminate against women on spouses, adoption or naturalisation, which this first version does not map. Legal summaries are paraphrased; check the primary text before citing.",srch:"Sources",foot:"Prototype by Sujung Park, Geneva Graduate Institute. Map data: Natural Earth via world-atlas.",trnote:"",
+  st:{t1:"Near-total bar",t2:"Fallback or discretion only",t3:"Gap for some children",pending:"Reform adopted, not in force",reformed:"Reformed",prop:"Reform proposed in 2026",other:"Adoption or naturalisation gaps",none:"Not among the 24"},
+  f1:"countries where mothers cannot pass nationality to their children on equal terms with fathers",f2:"of them with a near-total bar",f3:"reform adopted, not yet in force (Malaysia)",f4:"reform proposal under review (Syria, Nov 2026)",f5:"countries reformed since 1992",vw:"World",vm:"Africa and Middle East",va:"Asia and Pacific",
+  rule:"Current law",risk:"Statelessness risk",ref:"Reform status",who:"Who is driving change",gap:"No campaign named in the sources reviewed so far. This is a research gap, not an absence of action.",src:"Sources",asof:"As of",ph1:"Search a country",partial:"partial",nofile:"No detailed file yet. Status from the listed sources.",zin:"Zoom in",zout:"Zoom out",zreset:"Reset"},
+ fr:{unh:"Ce qu'ont dit les examens de l'ONU",unnone:"Nous n'avons pas encore trouvé d'examen de l'ONU qui aborde cette question.",unnoc:"Pas partie à la CEDAW : le Comité CEDAW ne l'examine donc pas. Le pays reste soumis à l'Examen périodique universel.",unupr:"Page pays de l'EPU",untb:"Documents des organes de traités",unn:"La plupart des entrées proviennent des résumés de séances publiques d'ONU Genève. Ils rapportent ce qui a été dit en séance ; les recommandations officielles figurent dans les documents des organes de traités ci-dessous.",ub:{"CEDAW": "Comité CEDAW", "CEDAWngo": "Comité CEDAW, audition de la société civile", "CRC": "Comité des droits de l'enfant", "CCPR": "Comité des droits de l'homme", "CERD": "Comité pour l'élimination de la discrimination raciale", "CMW": "Comité des travailleurs migrants", "UPR": "Examen périodique universel"},sh:"Comment les teintes sont attribuées",sh0:"Nous avons lu la description de chaque loi dans la note d'information 2026 du HCR et d'ONU Femmes, puis regroupé les pays selon les cas où une mère peut transmettre sa nationalité.",sh1:"Jamais, ou seulement dans un cas résiduel (par exemple, un enfant né hors mariage).",sh2:"Seulement à titre subsidiaire, si le père est inconnu, apatride ou n'a pas établi la filiation, ou sur demande discrétionnaire.",sh3:"Les mères le peuvent en général, mais certains enfants sont exclus, comme ceux nés à l'étranger ou de mères naturalisées.",sh4:"Ce regroupement est la lecture propre à ce projet, pas une classification officielle du HCR.",ack:"Seules figurent ici les personnes et organisations documentées dans des sources publiques. Bien d'autres mères, familles, juristes et associations locales ont œuvré pour le changement sans apparaître dans ces archives. Nous saluons leur engagement.",lnk:"Voir la source",sub:"Carte mondiale des discriminations de genre dans les lois sur la nationalité",lg:"Afficher sur la carte (cliquer pour filtrer)",find:"Trouver un pays",more:"Pour aller plus loin",ob:"Engagements internationaux",cedawR:"Partie à la CEDEF, avec une réserve à l'article 9(2) sur la nationalité des enfants",cedawP:"Partie à la CEDEF, sans réserve à l'article 9",cedawN:"Non partie à la CEDEF",s54y:"Partie à la Convention de 1954 relative au statut des apatrides",s54n:"Non partie à la Convention de 1954 relative au statut des apatrides",s61y:"Partie à la Convention de 1961 sur la réduction des cas d'apatridie",s61n:"Non partie à la Convention de 1961 sur la réduction des cas d'apatridie",prac:"En pratique",scale:"Personnes concernées",oth:"Autres discriminations (adoption, naturalisation)",law2:"Texte intégral de la loi",upr:"Examens de l'ONU sur les droits humains",help:"Besoin d'un conseil individuel ?",helpt:"Cette carte n'est pas un avis juridique. Les bureaux du HCR dans chaque pays et les organisations citées peuvent orienter. Les informations générales peuvent ne pas s'appliquer aux situations individuelles.",mc:"Enfants (24 pays)",mo:"Autres discriminations",onote:"Montre les discriminations touchant les enfants adoptés ou ceux de parents naturalisés (HCR 2026). Plus de 50 pays discriminent aussi les femmes autrement, par exemple pour le conjoint ; cette liste n'est pas encore cartographiée.",ver:"Historique des versions",dat:"Données",corr:"Corrections",chk:"Toutes les informations ont été vérifiées pour la dernière fois le 2 décembre 2026.",corrt:"Si vous repérez une erreur ou avez des informations à ajouter, écrivez à :",title:"Invisibles en droit",lede:"Dans 24 pays, une mère ne peut pas transmettre sa nationalité à son enfant dans les mêmes conditions qu'un père. Si le père ne le peut pas, l'enfant peut se retrouver sans aucune nationalité. Cette carte montre où, et qui fait bouger les choses.",mapnote:"Sélectionnez un pays, un point ou une ligne du tableau pour voir le détail. Faites glisser pour déplacer la carte ; utilisez + et −, deux doigts ou Ctrl + molette pour zoomer.",tlh:"Les lois changent quand des personnes les font bouger",tlp:"Derrière nombre de ces années, il y a des mères, des juristes et des associations de femmes qui se sont organisées. La réforme n'est pas une fin : des lacunes subsistent et des États retirent parfois la nationalité.",regh:"Pays par pays",showref:"Inclure les pays réformés",c1:"Pays",c2:"Situation actuelle",c3:"Réformes",c4:"Qui fait bouger les choses",c5:"Date",ph:"Comment cette carte est faite",p1h:"Agentivité, pas seulement préjudice",p1:"Quand les sources documentent des mères, des juristes ou des associations qui agissent, la fiche pays montre qui agit, à côté de la loi.",p2h:"Ne pas nuire",p2:"Pas de photos ni d'histoires d'enfants identifiables. Nous ne nommons que les personnes qui agissent publiquement sous leur nom dans des documents de l'ONU ou des campagnes ; quand les militantes risquent des représailles, nous citons la source, pas la personne.",p3h:"Chaque affirmation datée",p3:"Chaque fiche indique ses sources et une date. Base : note d'information 2026 du HCR et d'ONU Femmes (données à mars 2026), complétée par l'actualité jusqu'au 2 décembre 2026.",mh:"Les trois teintes",m1:"Les 24 pays suivent le décompte du HCR et d'ONU Femmes. Les trois teintes sont la lecture propre à ce projet, pas une classification officielle. La plus foncée : la mère ne peut pas transmettre, sauf cas résiduel. Moyenne : la nationalité de la mère ne compte qu'à titre subsidiaire (père inconnu, apatride ou absent) ou sur demande discrétionnaire. La plus claire : la discrimination touche certains enfants, par exemple nés à l'étranger ou de mères mariées.",m2:"Le gris ne signifie pas l'égalité : de nombreux pays discriminent encore les femmes pour le conjoint, l'adoption ou la naturalisation, non cartographiés ici. Les résumés juridiques sont des paraphrases ; vérifiez le texte original avant de citer.",srch:"Sources",foot:"Prototype de Sujung Park, Geneva Graduate Institute. Données cartographiques : Natural Earth via world-atlas.",trnote:"",
+  st:{t1:"Interdiction quasi totale",t2:"Seulement subsidiaire ou discrétionnaire",t3:"Lacune pour certains enfants",pending:"Réforme adoptée, pas en vigueur",reformed:"Réformé",prop:"Réforme proposée en 2026",other:"Discriminations liées à l'adoption ou à la naturalisation",none:"Hors des 24"},
+  f1:"pays où les mères ne peuvent transmettre leur nationalité à leurs enfants à égalité avec les pères",f2:"dont une interdiction quasi totale",f3:"réforme adoptée, pas encore en vigueur (Malaisie)",f4:"projet de réforme à l'examen (Syrie, nov. 2026)",f5:"pays réformés depuis 1992",vw:"Monde",vm:"Afrique et Moyen-Orient",va:"Asie et Pacifique",
+  rule:"Droit en vigueur",risk:"Risque d'apatridie",ref:"Réformes",who:"Qui fait bouger les choses",gap:"Aucune campagne nommée dans les sources consultées à ce stade. C'est une lacune de recherche, pas une absence d'action.",src:"Sources",asof:"À jour au",ph1:"Chercher un pays",partial:"partielle",nofile:"Pas encore de fiche détaillée. Statut selon les sources indiquées.",zin:"Zoom avant",zout:"Zoom arrière",zreset:"Réinitialiser"}
+};
+const FONTS={ko:"https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap",ar:"https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;700;800&display=swap"};
+const COL={t1:"var(--t1)",t2:"var(--t2)",t3:"var(--t3)",pending:"var(--t2)",reformed:"var(--ok)",other:"var(--oth)"};let M="kids";
+const ORDER=["t1","t2","t3","pending","reformed"];
+const SMALL=4e-4;
+const VIEWS={world:null,mena:[[-18,-28],[66,42]],asia:[[60,-12],[180,32]]};
+let V="world",L="en",D=null,GP=null,RES=null,SK={k:"status",d:1},tw=0,byId={},bySlug={},sel=null,show=new Set(ORDER),feats=[],proj=null;
+const Z={k:1,x:0,y:0,W:0,H:0};let dragged=false;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tx=o=>!o?"":typeof o==="string"?o:(o[L]||o.en||"");
+const t=k=>(T[L]&&T[L][k]!=null)?T[L][k]:T.en[k];
+const sn=x=>esc(x).split(/(?<=[.!?؟])\s+(?=[^\da-zà-ÿ(])/).map(p=>`<span class="sn">${p}</span>`).join("");
+const stl=c=>c.proposal?t("st")[c.status]+" · "+t("st").prop:t("st")[c.status];
+
+function figs(){
+ const cs=D.countries,n=s=>cs.filter(c=>c.status===s).length;
+ const disc=cs.filter(c=>["t1","t2","t3","pending"].includes(c.status)).length;
+ const rows=[[disc,t("f1"),"var(--t2)"],[n("t1"),t("f2"),"var(--t1)"],[n("pending"),t("f3"),"var(--t2)"],[cs.filter(c=>c.proposal).length,t("f4"),"var(--t3)"],[n("reformed"),t("f5"),"var(--ok)"]];
+ $("#figs").innerHTML=rows.map((r,i)=>{const f=T[L]&&T[L]["n"+(i+1)];return `<div class="fg" style="--c:${r[2]}"><b>${esc(f?f.replace("{n}",r[0]):r[0])}</b><span>${esc(r[1])}</span></div>`}).join("");
+}
+function legend(){
+ $("#onote").hidden=M!=="other";
+ if(M==="other"){$("#legend").innerHTML=`<li><button type="button" disabled style="cursor:default"><span class="sw" style="--c:var(--oth)"></span>${esc(t("st").other)}</button></li><li><button type="button" disabled style="cursor:default"><span class="sw" style="--c:var(--land)"></span>${esc(t("st").none)}</button></li>`;return}
+ $("#legend").innerHTML=ORDER.map(s=>`<li><button type="button" data-s="${s}" aria-pressed="${show.has(s)}"><span class="sw${s==="pending"?" hatch":""}" style="--c:${COL[s]}"></span>${esc(t("st")[s])}</button></li>`).join("")+`<li><button type="button" disabled style="cursor:default"><span class="sw ring"></span>${esc(t("st").prop)}</button></li><li><button type="button" disabled style="cursor:default"><span class="sw" style="--c:var(--land)"></span>${esc(t("st").none)}</button></li>`;
+ for(const b of document.querySelectorAll("#legend button[data-s]"))b.onclick=()=>{const s=b.dataset.s;show.has(s)?show.delete(s):show.add(s);if(!show.size)ORDER.forEach(x=>show.add(x));legend();paint()};
+}
+function draw(){
+ const svg=$("#map"),W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
+ const bb=VIEWS[V];proj=d3.geoEqualEarth();if(V==="asia")proj.rotate([-120,0]);
+ proj.fitExtent([[4,4],[W-4,H-4]],bb?{type:"MultiPoint",coordinates:[bb[0],bb[1],[bb[0][0],bb[1][1]],[bb[1][0],bb[0][1]],[(bb[0][0]+bb[1][0])/2,bb[0][1]],[(bb[0][0]+bb[1][0])/2,bb[1][1]]]}:{type:"Sphere"});
+ if(bb)proj.clipExtent([[-W,-H],[2*W,2*H]]);
+ const path=d3.geoPath(proj);GP=path;
+ let h=`<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="var(--bg)"/><rect width="3" height="6" fill="var(--t2)"/></pattern></defs><g id="vp"><path d="${path({type:"Sphere"})||""}" fill="none" stroke="var(--line)" vector-effect="non-scaling-stroke"/>`;
+ h+=feats.map(f=>{const c=byId[f.id];return `<path class="cty${c?" on":""}" data-id="${f.id}" d="${path(f)||""}"/>`}).join("");
+ const r0=W<520?4:V==="world"?5.5:7;
+ h+=D.countries.filter(c=>c.mk||(c.status!=="reformed"&&c._area<SMALL)).map(c=>{const p=proj(c.mk||c._ctr);return p?`<circle class="mk" data-id="${c.id}" data-r="${r0}" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${r0}"/>`:""}).join("");
+ h+=D.countries.filter(c=>c.proposal).map(c=>{const p=proj(c._ctr);return p?`<circle class="ring" data-r="${W<520?9:13}" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="13" fill="none" stroke="var(--ink)" stroke-width="1.6" stroke-dasharray="3 3" vector-effect="non-scaling-stroke" pointer-events="none"/>`:""}).join("");
+ svg.innerHTML=`<title id="maplab">${esc(t("title"))}</title>`+h+`<text id="lbl" class="lbl" text-anchor="middle"></text></g>`;
+ Z.k=1;Z.x=0;Z.y=0;Z.W=W;Z.H=H;apply();paint();label();
+}
+function apply(){
+ const g=$("#vp");if(!g)return;
+ Z.x=Math.min(0,Math.max(Z.W-Z.W*Z.k,Z.x));Z.y=Math.min(0,Math.max(Z.H-Z.H*Z.k,Z.y));
+ g.setAttribute("transform",`translate(${Z.x.toFixed(1)},${Z.y.toFixed(1)}) scale(${Z.k.toFixed(3)})`);
+ for(const c of g.querySelectorAll("circle[data-r]"))c.setAttribute("r",(+c.dataset.r/Z.k).toFixed(2));
+ $("#map").classList.toggle("zoomed",Z.k>1.01);
+ const lb=$("#lbl");if(lb){lb.style.fontSize=(13/Z.k)+"px";lb.style.strokeWidth=(4/Z.k)+"px";lb.setAttribute("dy",(-12/Z.k).toFixed(2))}
+}
+function zoomAt(f,cx,cy){
+ const k2=Math.min(12,Math.max(1,Z.k*f));if(k2===Z.k)return;
+ Z.x=cx-(cx-Z.x)*(k2/Z.k);Z.y=cy-(cy-Z.y)*(k2/Z.k);Z.k=k2;apply();
+}
+function label(){
+ const lb=$("#lbl");if(!lb||!proj)return;
+ if(!sel){lb.textContent="";return}
+ const p=proj(sel.mk||sel._ctr);if(!p){lb.textContent="";return}
+ lb.setAttribute("x",p[0].toFixed(1));lb.setAttribute("y",p[1].toFixed(1));lb.textContent=tx(sel.name);
+}
+function focusOn(c){
+ if(!GP||!c)return;
+ let x0,y0,x1,y1;const f=feats.find(f=>f.id===c.id);
+ if(c.mk||!f||c._area<SMALL){const p=proj(c.mk||c._ctr);if(!p)return;[x0,y0,x1,y1]=[p[0]-30,p[1]-30,p[0]+30,p[1]+30]}
+ else{const b=GP.bounds(f);[x0,y0,x1,y1]=[b[0][0],b[0][1],b[1][0],b[1][1]];if(x1-x0>Z.W*0.8){const p=proj(c._ctr);[x0,y0,x1,y1]=[p[0]-40,p[1]-40,p[0]+40,p[1]+40]}}
+ const k=Math.min(5,Math.max(1,0.35*Math.min(Z.W/Math.max(x1-x0,1),Z.H/Math.max(y1-y0,1))));
+ const tx2=Z.W/2-(x0+x1)/2*k,ty2=Z.H/2-(y0+y1)/2*k;
+ const a={k:Z.k,x:Z.x,y:Z.y},red=matchMedia("(prefers-reduced-motion:reduce)").matches,t0=performance.now(),id=++tw;
+ const step=n=>{if(id!==tw)return;const q=red?1:Math.min(1,(n-t0)/450),e=q<.5?2*q*q:1-((-2*q+2)**2)/2;Z.k=a.k+(k-a.k)*e;Z.x=a.x+(tx2-a.x)*e;Z.y=a.y+(ty2-a.y)*e;apply();if(q<1)requestAnimationFrame(step)};
+ requestAnimationFrame(step);
+}
+function paint(){
+ for(const el of document.querySelectorAll("#map [data-id]")){
+  const c=byId[el.dataset.id];
+  if(M==="other"){el.setAttribute("fill",c&&c.other?"var(--oth)":"var(--land)");el.classList.remove("dim");if(el.tagName==="circle")el.style.display=c&&c.other?"":"none";el.classList.toggle("sel",!!c&&c===sel);continue}
+  if(el.tagName==="circle")el.style.display=c&&c.status==="other"?"none":"";
+  el.setAttribute("fill",!c||c.status==="other"?"var(--land)":c.status==="pending"?"url(#hatch)":COL[c.status]);
+  el.classList.toggle("dim",!!c&&!show.has(c.status));
+  el.classList.toggle("sel",!!c&&c===sel);
+ }
+}
+function pick(c,push,foc){
+ if(!c)return;sel=c;paint();renderFile();label();if(foc)focusOn(c);
+ if(push&&location.hash!=="#"+c.slug)history.replaceState(null,"","#"+c.slug);
+}
+function renderFile(){
+ const c=sel;if(!c)return;
+ const S=D.sources,srcs=(c.src||[]).map(k=>S[k]).filter(Boolean);
+ let h=`<span class="chip"><span class="sw${c.status==="pending"?" hatch":""}" style="--c:${COL[c.status]}"></span>${esc(stl(c))}${c.year?" · "+c.year:""}</span><h2>${esc(tx(c.name))}</h2><p class="law" dir="ltr">${esc(c.law)}</p>`;
+ if(c.rule)h+=`<h3>${esc(t("rule"))}</h3><p>${sn(tx(c.rule))}</p>`;
+ if(c.risk)h+=`<h3>${esc(t("risk"))}</h3><p>${sn(tx(c.risk))}</p>`;
+ if(c.practice)h+=`<h3>${esc(t("prac"))}</h3><p>${sn(tx(c.practice))}</p>`;
+ if(c.scale)h+=`<h3>${esc(t("scale"))}</h3><p>${sn(tx(c.scale))}</p>`;
+ if(c.reform)h+=`<h3>${esc(t("ref"))}</h3><p>${sn(tx(c.reform))}</p>`;
+ if(c.oth)h+=`<h3>${esc(t("oth"))}</h3><p>${sn(tx(c.oth))}</p>`;
+ if(c.ob){const o=c.ob,ce=o.cedaw==="res"?["w","!","cedawR"]:o.cedaw==="party"?["y","✓","cedawP"]:["n","×","cedawN"];
+  h+=`<div class="box"><h3>${esc(t("ob"))}</h3><ul class="ob"><li><i class="${ce[0]}">${ce[1]}</i><span>${esc(t(ce[2]))}</span></li><li><i class="${o.s54?"y":"n"}">${o.s54?"✓":"×"}</i><span>${esc(t(o.s54?"s54y":"s54n"))}</span></li><li><i class="${o.s61?"y":"n"}">${o.s61?"✓":"×"}</i><span>${esc(t(o.s61?"s61y":"s61n"))}</span></li></ul>${c.obn?`<p class="note">${esc(tx(c.obn))}</p>`:""}<div class="lk"><a href="https://www.refworld.org/" target="_blank" rel="noopener">${esc(t("law2"))}: Refworld ↗</a><a href="https://globalcit.eu/country-profiles/" target="_blank" rel="noopener">GLOBALCIT ↗</a></div></div>`}
+ if(c.un){const ub=t("ub")||{},I=c.iso||[];
+  h+=`<div class="box un"><h3>${esc(t("unh"))}</h3>${c.un.length?`<ul>${c.un.map(e=>{const s=S[e.s];return `<li><b>${esc(e.y)} · ${esc(ub[e.b]||e.b)}</b>${sn(tx(e.t))}${s?` <a href="${esc(s.u)}" target="_blank" rel="noopener" class="sl">${esc(t("lnk"))} ↗</a>`:""}</li>`}).join("")}</ul>${c.un.some(e=>S[e.s]&&/ungeneva/.test(S[e.s].u))?`<p class="note">${esc(t("unn"))}</p>`:""}`:`<p>${esc(t(c.ob&&c.ob.cedaw==="none"?"unnoc":"unnone"))}</p>`}${I.length?`<div class="lk"><a href="https://www.ohchr.org/en/hr-bodies/upr/${I[0].toLowerCase()}-index" target="_blank" rel="noopener">${esc(t("unupr"))} ↗</a><a href="https://tbinternet.ohchr.org/_layouts/15/TreatyBodyExternal/Countries.aspx?CountryCode=${I[1]}&amp;Lang=EN" target="_blank" rel="noopener">${esc(t("untb"))} ↗</a></div>`:""}</div>`}
+ if(!c.rule&&!c.reform&&!c.oth)h+=`<p class="note">${esc(t("nofile"))}</p>`;
+ if(c.actors&&c.actors.length)h+=`<div class="act"><h3>${esc(t("who"))}</h3><ul>${c.actors.map(a=>{const u=S[a.s]&&S[a.s].u;const nm=esc(tx(a.n));return `<li><b class="sn">${u?`<a href="${esc(u)}" target="_blank" rel="noopener" title="${esc(t("lnk"))}">${nm}<span aria-hidden="true">↗</span></a>`:nm}</b>${sn(tx(a.r))}</li>`}).join("")}</ul><p class="ack">${esc(t("ack"))}</p></div>`;
+ h+=`<div class="src"><b>${esc(t("src"))}</b> · ${esc(t("asof"))} ${esc(c.asOf)}<ol dir="ltr">${srcs.map(s=>`<li><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>${s.d?" ("+esc(s.d)+")":""}</li>`).join("")}</ol></div>`;
+ $("#file").innerHTML=h;
+}
+function timeline(){
+ const ev=[];
+ for(const c of D.countries){
+  if(c.status==="reformed")ev.push([c.year,c,"var(--ok)",""]);
+  if(c.status==="pending")ev.push([c.year,c,"var(--t2)",t("st").pending]);
+  if(c.proposal)ev.push([2026,c,"var(--t3)",t("st").prop]);
+  if(c.slug==="iran")ev.push([2019,c,"var(--t3)",t("partial")]);
+ }
+ ev.sort((a,b)=>a[0]-b[0]);
+ const ds=[...new Set(ev.map(e=>Math.floor(e[0]/10)*10))];
+ $("#tl").innerHTML=ds.map(d=>`<div class="dec"><b>${d}–${d+9}</b><div class="pills">${ev.filter(e=>Math.floor(e[0]/10)*10===d).map(e=>`<button type="button" class="pill" data-slug="${e[1].slug}" style="--c:${e[2]}"><i></i><em>${e[0]}</em> ${esc(tx(e[1].name))}${e[3]?" · "+esc(e[3]):""}</button>`).join("")}</div></div>`).join("");
+}
+function table(){
+ const q=$("#q").value.trim().toLowerCase(),sr=$("#showref").checked;
+ const rows=D.countries.filter(c=>(sr||!["reformed","other"].includes(c.status))&&(!q||tx(c.name).toLowerCase().includes(q)||c.name.en.toLowerCase().includes(q))).sort((a,b)=>{const nm=tx(a.name).localeCompare(tx(b.name),L);let r=SK.k==="name"?nm:SK.k==="asOf"?String(a.asOf).localeCompare(String(b.asOf)):ORDER.indexOf(a.status)-ORDER.indexOf(b.status);return (r||nm)*(r?SK.d:1)});
+ for(const th of document.querySelectorAll("#reg th.so"))th.setAttribute("aria-sort",th.dataset.k===SK.k?(SK.d>0?"ascending":"descending"):"none");
+ $("#reg tbody").innerHTML=rows.map(c=>`<tr data-slug="${c.slug}" tabindex="0"><td><span class="dot" style="--c:${COL[c.status]}"></span>${esc(tx(c.name))}</td><td>${esc(stl(c))}</td><td>${c.reform?esc(tx(c.reform)):c.year?String(c.year):"–"}</td><td>${c.actors&&c.actors.length?c.actors.map(a=>esc(tx(a.n))).join("; "):"–"}</td><td style="white-space:nowrap">${esc(c.asOf)}</td></tr>`).join("");
+ for(const r of document.querySelectorAll("#reg tbody tr"))r.querySelectorAll("td").forEach((td,i)=>td.dataset.l=document.querySelectorAll("#reg th")[i].textContent);
+}
+function sources(){
+ $("#srcall").innerHTML=Object.values(D.sources).map(s=>`<li><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>${s.d?" ("+esc(s.d)+")":""}</li>`).join("");
+}
+function resources(){
+ if(!RES)return;
+ $("#res").innerHTML=RES.groups.map(g=>`<div><h3>${esc(tx(g.t))}</h3><ul>${g.items.map(i=>`<li><a href="${esc(i.u)}" target="_blank" rel="noopener">${esc(i.n)}<span aria-hidden="true">↗</span></a><p>${esc(tx(i.d))}</p></li>`).join("")}</ul></div>`).join("");
+}
+function clist(){
+ $("#clist").innerHTML=D.countries.map(c=>tx(c.name)).sort((a,b)=>a.localeCompare(b,L)).map(n=>`<option value="${esc(n)}"></option>`).join("");
+ $("#find").placeholder=t("find");$("#find").setAttribute("aria-label",t("find"));
+}
+function merge(l,data){
+ T[l]=data.ui;
+ for(const[slug,x] of Object.entries(data.c||{})){
+  const c=bySlug[slug];if(!c)continue;
+  if(x.name)c.name[l]=x.name;
+  for(const k of ["rule","risk","reform","practice","scale","oth","obn"])if(x[k]&&c[k])c[k][l]=x[k];
+  (x.un||[]).forEach((y,i)=>{const e=(c.un||[])[i];if(e&&y)e.t[l]=y});
+  (x.a||[]).forEach((y,i)=>{const a=(c.actors||[])[i];if(!a)return;if(y.r)a.r[l]=y.r;if(y.n){if(typeof a.n==="string")a.n={en:a.n};a.n[l]=y.n}});
+ }
+}
+async function setLang(l){
+ if(!T[l]){
+  try{merge(l,await fetch(`data/lang/${l}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}))}catch(e){return}
+ }
+ if(FONTS[l]&&!document.getElementById("f-"+l)){const k=document.createElement("link");k.id="f-"+l;k.rel="stylesheet";k.href=FONTS[l];document.head.appendChild(k)}
+ L=l;i18n();
+}
+function i18n(){
+ const de=document.documentElement;de.lang=L;de.dir=L==="ar"?"rtl":"ltr";
+ for(const el of document.querySelectorAll("[data-i]")){const v=t(el.dataset.i);if(v){if(el.matches(".lede,.m-tl p,[data-i=mapnote]"))el.innerHTML=sn(v);else el.textContent=v}}
+ document.title=t("title");$("#q").placeholder=t("ph1");$("#q").setAttribute("aria-label",t("ph1"));
+ $("#zi").setAttribute("aria-label",t("zin"));$("#zo").setAttribute("aria-label",t("zout"));$("#zr").setAttribute("aria-label",t("zreset"));
+ for(const b of document.querySelectorAll(".lang button"))b.setAttribute("aria-pressed",b.dataset.l===L);
+ figs();legend();timeline();table();renderFile();resources();clist();label();
+ for(const el of document.querySelectorAll("#map [data-id]")){const c=byId[el.dataset.id];if(c&&el.tagName==="path")el.setAttribute("aria-label",tx(c.name))}
+ const tt=$("#maplab");if(tt)tt.textContent=t("title");
+}
+function hashPick(){const s=location.hash.slice(1);if(bySlug[s])pick(bySlug[s],false,true)}
+function bind(){
+ for(const b of document.querySelectorAll(".lang button"))b.onclick=()=>setLang(b.dataset.l);
+ const svg=$("#map"),tip=$("#tip"),fig=$("#fig");
+ const hit=e=>{const el=e.target.closest&&e.target.closest("[data-id]");return el&&byId[el.dataset.id]};
+ svg.addEventListener("click",e=>{if(dragged){dragged=false;return}const c=hit(e);if(c){pick(c,true);if(innerWidth<=980)$("#file").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}});
+ svg.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){const c=hit(e);if(c){e.preventDefault();pick(c,true)}}});
+ const loc=e=>{const r=svg.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+ const P=new Map();let last=null,dist=0,start=null;
+ svg.addEventListener("pointerdown",e=>{P.set(e.pointerId,loc(e));dragged=false;start=loc(e);last=null;if(P.size===2){const[a,b]=[...P.values()];dist=Math.hypot(a[0]-b[0],a[1]-b[1])}});
+ addEventListener("pointermove",e=>{
+  if(P.has(e.pointerId)){
+   const p=loc(e);
+   if(P.size===1){
+    const prev=P.get(e.pointerId);
+    if(Math.hypot(p[0]-start[0],p[1]-start[1])>4){dragged=true;svg.classList.add("drag")}
+    if(dragged){Z.x+=p[0]-prev[0];Z.y+=p[1]-prev[1];apply()}
+    P.set(e.pointerId,p);
+   }else if(P.size===2){
+    P.set(e.pointerId,p);const[a,b]=[...P.values()];const d=Math.hypot(a[0]-b[0],a[1]-b[1]);
+    if(dist>0){zoomAt(d/dist,(a[0]+b[0])/2,(a[1]+b[1])/2);dragged=true}dist=d;
+   }
+   tip.style.display="none";return;
+  }
+  if(e.target.closest&&e.target.closest("#map")){const c=hit(e);if(!c){tip.style.display="none";return}const r=fig.getBoundingClientRect();tip.style.display="block";tip.textContent=tx(c.name)+" · "+stl(c);tip.style.left=Math.min(Math.max(e.clientX-r.left,90),r.width-90)+"px";tip.style.top=(e.clientY-r.top)+"px"}
+ });
+ const up=e=>{P.delete(e.pointerId);if(P.size<2)dist=0;if(!P.size)svg.classList.remove("drag")};
+ addEventListener("pointerup",up);addEventListener("pointercancel",up);
+ svg.addEventListener("pointerleave",()=>tip.style.display="none");
+ svg.addEventListener("wheel",e=>{if(!(e.ctrlKey||e.metaKey))return;e.preventDefault();const p=loc(e);zoomAt(Math.exp(-e.deltaY*0.01),p[0],p[1])},{passive:false});
+ $("#zi").onclick=()=>zoomAt(1.6,Z.W/2,Z.H/2);$("#zo").onclick=()=>zoomAt(1/1.6,Z.W/2,Z.H/2);$("#zr").onclick=()=>{Z.k=1;Z.x=0;Z.y=0;apply()};
+ for(const b of document.querySelectorAll(".mode button"))b.onclick=()=>{M=b.dataset.m;for(const x of document.querySelectorAll(".mode button"))x.setAttribute("aria-pressed",x===b);legend();paint();Z.k=1;Z.x=0;Z.y=0;apply()};
+ for(const b of document.querySelectorAll(".views button"))b.onclick=()=>{V=b.dataset.v;for(const x of document.querySelectorAll(".views button"))x.setAttribute("aria-pressed",x===b);draw()};
+ $("#tl").addEventListener("click",e=>{const b=e.target.closest("[data-slug]");if(b){pick(bySlug[b.dataset.slug],true,true);$("#fig").scrollIntoView({behavior:"smooth",block:"start"})}});
+ const reg=$("#reg tbody");
+ reg.addEventListener("click",e=>{const r=e.target.closest("tr");if(r){pick(bySlug[r.dataset.slug],true,true);$("#fig").scrollIntoView({behavior:"smooth",block:"start"})}});
+ reg.addEventListener("keydown",e=>{if(e.key==="Enter"){const r=e.target.closest("tr");if(r){pick(bySlug[r.dataset.slug],true,true);$("#fig").scrollIntoView({block:"start"})}}});
+ const fd=$("#find");fd.addEventListener("input",()=>{const v=fd.value.trim().toLowerCase();if(!v)return;const c=D.countries.find(c=>tx(c.name).toLowerCase()===v||c.name.en.toLowerCase()===v);if(c){pick(c,true,true);fd.value="";fd.blur()}});
+ fd.addEventListener("keydown",e=>{if(e.key==="Enter"){const v=fd.value.trim().toLowerCase();const c=D.countries.find(c=>tx(c.name).toLowerCase().startsWith(v)||c.name.en.toLowerCase().startsWith(v));if(c&&v){pick(c,true,true);fd.value=""}}});
+ for(const th of document.querySelectorAll("#reg th.so"))th.addEventListener("click",()=>{const k=th.dataset.k;SK=SK.k===k?{k,d:-SK.d}:{k,d:1};table()});
+ $("#q").addEventListener("input",table);$("#showref").addEventListener("change",table);
+ addEventListener("hashchange",hashPick);
+ let rw=$("#fig").clientWidth;const ro=new ResizeObserver(()=>{const w=$("#fig").clientWidth;if(w!==rw){rw=w;draw()}});ro.observe($("#fig"));
+}
+async function start(){
+ try{
+  const [w,d,rs]=await Promise.all([fetch("data/world.json").then(r=>r.json()),fetch("data/countries.json").then(r=>r.json()),fetch("data/resources.json").then(r=>r.json()).catch(()=>null)]);RES=rs;
+  D=d;feats=topojson.feature(w,w.objects.countries).features;
+  const fid={};for(const f of feats)fid[f.id]=f;
+  for(const c of D.countries){byId[c.id]=c;bySlug[c.slug]=c;const f=fid[c.id];c._area=f?d3.geoArea(f):0;c._ctr=c.mk||(f?d3.geoCentroid(f):[0,0])}
+  sources();bind();
+  const hs=bySlug[location.hash.slice(1)];sel=hs||bySlug.syria;
+  if(innerWidth<600){V="mena";for(const x of document.querySelectorAll(".views button"))x.setAttribute("aria-pressed",x.dataset.v===V)}
+  i18n();draw();if(hs)focusOn(hs);
+ }catch(err){$("#file").textContent="The data could not load. Please reload the page.";console.error(err)}
+}
+start();
+}
+</script>
+</body>
+</html>

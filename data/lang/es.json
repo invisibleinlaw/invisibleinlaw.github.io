@@ -1,0 +1,499 @@
+{
+ "ui": {
+  "title": "Invisibles ante la ley",
+  "lede": "En 24 países, una madre no puede transmitir su nacionalidad a su hijo o hija en las mismas condiciones que un padre. Si el padre tampoco puede, la criatura puede quedar sin ninguna nacionalidad. Este mapa muestra dónde ocurre y quién lo está cambiando.",
+  "mapnote": "Seleccione un país, un punto o una fila de la tabla para ver los detalles. Arrastre para mover el mapa y use + y −, dos dedos o Ctrl + rueda para acercar.",
+  "tlh": "Las leyes cambian cuando la gente las mueve",
+  "tlp": "Detrás de muchos de estos años hubo madres, juristas y organizaciones de mujeres que se organizaron. La reforma tampoco es el final: algunas leyes aún dejan vacíos y los Estados pueden retirar la nacionalidad.",
+  "regh": "País por país",
+  "showref": "Incluir países reformados",
+  "c1": "País",
+  "c2": "Situación actual",
+  "c3": "Reformas",
+  "c4": "Quién impulsa el cambio",
+  "c5": "Fecha",
+  "srch": "Fuentes",
+  "foot": "Prototipo de Sujung Park, Geneva Graduate Institute. Datos cartográficos: Natural Earth vía world-atlas.",
+  "st": {
+   "t1": "Prohibición casi total",
+   "t2": "Solo subsidiaria o discrecional",
+   "t3": "Vacío para algunos niños",
+   "pending": "Reforma aprobada, sin vigor",
+   "reformed": "Reformado",
+   "prop": "Reforma propuesta en 2026",
+   "none": "Fuera de los 24",
+   "other": "Discriminación por adopción o naturalización"
+  },
+  "f1": "países donde las madres no pueden transmitir la nacionalidad a sus hijos en igualdad con los padres",
+  "f2": "de ellos con una prohibición casi total",
+  "f3": "reforma aprobada, aún sin vigor (Malasia)",
+  "f4": "propuesta de reforma en estudio (Siria, nov. 2026)",
+  "f5": "países reformados desde 1992",
+  "vw": "Mundo",
+  "vm": "África y Oriente Medio",
+  "va": "Asia y Pacífico",
+  "rule": "Ley vigente",
+  "risk": "Riesgo de apatridia",
+  "ref": "Reformas",
+  "who": "Quién impulsa el cambio",
+  "src": "Fuentes",
+  "asof": "Fecha",
+  "ph1": "Buscar un país",
+  "partial": "parcial",
+  "nofile": "Aún sin ficha detallada. Estado según las fuentes indicadas.",
+  "zin": "Acercar",
+  "zout": "Alejar",
+  "zreset": "Restablecer",
+  "sh": "Cómo se asignan los tonos",
+  "sh0": "Leímos cómo describe cada ley la Nota de antecedentes 2026 de ACNUR y ONU Mujeres, y agrupamos los países según cuándo puede una madre transmitir su nacionalidad.",
+  "sh1": "Nunca, o solo en un caso residual (por ejemplo, un hijo nacido fuera del matrimonio).",
+  "sh2": "Solo de forma subsidiaria, si el padre es desconocido, apátrida o no ha establecido la filiación, o mediante solicitud discrecional.",
+  "sh3": "Las madres pueden en general, pero se excluye a ciertos niños, como los nacidos en el extranjero o los hijos de madres naturalizadas.",
+  "sh4": "Esta agrupación es una lectura propia del proyecto, no una clasificación oficial de ACNUR.",
+  "ack": "Aquí solo figuran las personas y organizaciones documentadas en fuentes públicas. Muchas otras madres, familias, juristas y organizaciones locales han impulsado el cambio sin aparecer en estos registros. Reconocemos y honramos su labor.",
+  "lnk": "Ver fuente",
+  "sub": "Mapa mundial de la discriminación de género en las leyes de nacionalidad",
+  "lg": "Mostrar en el mapa (pulse para filtrar)",
+  "find": "Buscar un país",
+  "more": "Para saber más",
+  "ob": "Compromisos internacionales",
+  "cedawR": "Parte de la CEDAW, con reserva al art. 9(2) (nacionalidad de los hijos)",
+  "cedawP": "Parte de la CEDAW, sin reserva al art. 9",
+  "cedawN": "No es parte de la CEDAW",
+  "s54y": "Parte de la Convención de 1954 sobre apátridas",
+  "s54n": "No es parte de la Convención de 1954 sobre apátridas",
+  "s61y": "Parte de la Convención de 1961 para reducir la apatridia",
+  "s61n": "No es parte de la Convención de 1961 para reducir la apatridia",
+  "prac": "En la práctica",
+  "scale": "Personas afectadas",
+  "oth": "Otras discriminaciones (adopción, naturalización)",
+  "law2": "Texto completo de la ley",
+  "upr": "Exámenes de derechos humanos de la ONU",
+  "mc": "Hijos (24 países)",
+  "mo": "Otras discriminaciones",
+  "onote": "Muestra la discriminación respecto de hijos adoptados o de progenitores naturalizados (ACNUR 2026). Más de 50 países discriminan además a las mujeres en otros ámbitos, como la nacionalidad del cónyuge; esa lista aún no está cartografiada.",
+  "ver": "Historial de versiones",
+  "dat": "Datos",
+  "corr": "Correcciones",
+  "chk": "Toda la información se verificó por última vez el 2 de diciembre de 2026.",
+  "corrt": "Si detecta un error o tiene información que añadir, escriba a:",
+  "unh": "Lo que han dicho los exámenes de la ONU",
+  "unnone": "Aún no hemos encontrado un examen de la ONU que trate esta cuestión.",
+  "unnoc": "No es parte de la CEDAW, por lo que el Comité CEDAW no lo examina. Sigue sometido al Examen Periódico Universal.",
+  "unupr": "Página del país en el EPU",
+  "untb": "Documentos de los órganos de tratados",
+  "unn": "La mayoría de las entradas proceden de los resúmenes de sesiones públicas de ONU Ginebra. Recogen lo que se dijo en la sala; las recomendaciones formales están en los documentos de los órganos de tratados enlazados abajo.",
+  "ub": {
+   "CEDAW": "Comité CEDAW",
+   "CEDAWngo": "Comité CEDAW, sesión con la sociedad civil",
+   "CRC": "Comité de los Derechos del Niño",
+   "CCPR": "Comité de Derechos Humanos",
+   "CERD": "Comité para la Eliminación de la Discriminación Racial",
+   "CMW": "Comité de Trabajadores Migratorios",
+   "UPR": "Examen Periódico Universal"
+  }
+ },
+ "c": {
+  "qatar": {
+   "name": "Catar",
+   "rule": "Las madres cataríes no pueden transmitir su nacionalidad a sus hijos, sin excepción, aunque queden apátridas. Los hijos de madres cataríes tienen prioridad para naturalizarse, pero solo tras más de 25 años en Catar, y su aplicación práctica no está clara.",
+   "risk": "Si el padre es apátrida, desconocido o no puede transmitir su nacionalidad, no hay vía a través de la madre.",
+   "un": [
+    "Un experto señaló que las mujeres cataríes no pueden transmitir su nacionalidad a sus hijos ni a su cónyuge extranjero y preguntó si se prevé cambiarlo. La delegación respondió que los hijos de madres cataríes pueden obtener la residencia permanente.",
+    "Una experta afirmó que, pese a las recomendaciones de varios órganos de derechos humanos de la ONU, las cataríes casadas con extranjeros siguen sin poder transmitir su nacionalidad a sus hijos."
+   ]
+  },
+  "somalia": {
+   "name": "Somalia",
+   "rule": "Las madres somalíes no pueden transmitir su nacionalidad a sus hijos en ninguna circunstancia.",
+   "risk": "La ley no ofrece ninguna salvaguardia si el padre es apátrida, desconocido o está ausente, algo grave en un contexto de desplazamiento prolongado."
+  },
+  "kuwait": {
+   "name": "Kuwait",
+   "rule": "Una madre kuwaití no puede transmitir automáticamente su nacionalidad en ningún caso. Solo cabe una concesión discrecional si el padre es desconocido o la filiación no está establecida, y únicamente al alcanzar la mayoría de edad.",
+   "risk": "Los hijos de madres kuwaitíes y padres apátridas no tienen vía automática a la nacionalidad.",
+   "reform": "Un decreto de 2024 modificó la ley; las madres siguen sin poder transmitirla automáticamente.",
+   "un": [
+    "Las expertas plantearon la Ley de Nacionalidad. La delegación respondió que la nacionalidad kuwaití se transmite por vía paterna y que los hijos de kuwaitíes y padres extranjeros conservan la nacionalidad del padre."
+   ]
+  },
+  "lebanon": {
+   "name": "Líbano",
+   "rule": "Una madre libanesa solo puede transmitir su nacionalidad a un hijo nacido fuera del matrimonio, y solo si es la primera en reconocerlo legalmente.",
+   "risk": "Los hijos de libanesas casadas con padres apátridas o refugiados (por ejemplo, palestinos o sirios) pueden quedar sin nacionalidad.",
+   "a": [
+    {
+     "r": "Campaña iniciada a comienzos de los 2000 por CRTD.A en Beirut junto con mujeres afectadas; se extendió a otros países árabes y seguía activa en 2021."
+    },
+    {
+     "r": "Contribución conjunta al Examen Periódico Universal de la ONU (2021) pidiendo igualdad en la transmisión."
+    }
+   ],
+   "un": [
+    "Una experta señaló que la imposibilidad de que las libanesas transmitan su nacionalidad afecta los derechos de sus hijos. La delegación indicó que se estaba preparando un proyecto de ley para permitirlo."
+   ]
+  },
+  "libya": {
+   "name": "Libia",
+   "rule": "Una madre libia solo puede transmitir su nacionalidad en casos limitados. Un niño nacido en Libia de madre libia y padre desconocido, apátrida o de nacionalidad no identificada puede recibirla de forma discrecional; su eficacia práctica no está clara.",
+   "risk": "Salvaguardias débiles y discrecionales; el desplazamiento dificulta probar la situación del padre."
+  },
+  "bahrain": {
+   "name": "Baréin",
+   "rule": "Las madres bareiníes solo transmiten su nacionalidad, a hijos nacidos en Baréin o en el extranjero, si el padre es desconocido.",
+   "risk": "Cuando un padre pierde la nacionalidad, sus hijos pueden perderla también. Tras la privación de nacionalidad de 69 personas el 27 de abril de 2026, se informó de niños de entre unos 3 meses y 14 años que la perdieron aunque sus madres siguen siendo bareiníes.",
+   "a": [
+    {
+     "n": "34 organizaciones, entre ellas Bahrain Forum for Human Rights, Salam DHR y Al Rawnaq",
+     "r": "Carta conjunta al Rey (8 de junio de 2026) pidiendo proteger la nacionalidad de los niños y el derecho de las madres a transmitirla."
+    }
+   ],
+   "scale": "69 personas fueron privadas de su nacionalidad el 27 de abril de 2026. Se informó de que, como consecuencia, sus hijos también la perdieron.",
+   "un": [
+    "Una experta calificó de preocupante la Ley de Ciudadanía, porque discrimina el derecho de las bareiníes a transmitir su nacionalidad a sus hijos."
+   ]
+  },
+  "jordan": {
+   "name": "Jordania",
+   "rule": "Una madre jordana solo transmite su nacionalidad a un hijo nacido en Jordania cuyo padre sea de nacionalidad desconocida, apátrida o no haya establecido la filiación. En la práctica puede aplicarse muy poco.",
+   "risk": "Los hijos de jordanas y padres extranjeros, en su mayoría palestinos, quedan fuera de la salvaguardia. Una decisión del Gobierno en 2014 facilitó el acceso a algunos servicios (educación, salud, empleo), pero no la nacionalidad.",
+   "a": [
+    {
+     "n": "«Mi madre es jordana y su nacionalidad es mi derecho»",
+     "r": "Campaña fundada a finales de los 2000 por Nimat Habashneh, madre jordana; organizó más de 75 sentadas y continuó tras su muerte en 2015."
+    },
+    {
+     "n": "Coalición «Mi nacionalidad es el derecho de mi familia»",
+     "r": "Coalición de organizaciones y personas formada en 2013 para lograr una reforma legal."
+    }
+   ],
+   "practice": "La decisión de 2014 exige que la madre haya residido legalmente cinco años en Jordania. HRW informó en 2018 de que muchos niños seguían teniendo dificultades para renovar la residencia, obtener permisos de trabajo y acceder a la sanidad subvencionada.",
+   "scale": "En 2014, el Ministerio del Interior contabilizó 88 983 jordanas casadas con no jordanos y 355 932 hijos registrados en esas familias.",
+   "un": [
+    "El Comité recomendó a Jordania eliminar la discriminación de su Ley de Nacionalidad.",
+    "La delegación explicó que la ley de nacionalidad responde a varias consideraciones, entre ellas la soberanía."
+   ]
+  },
+  "syria": {
+   "name": "Siria",
+   "rule": "Las madres sirias solo transmiten su nacionalidad a un hijo nacido en Siria cuyo padre no establezca la filiación.",
+   "risk": "Los hijos de sirias nacidos en el exilio, o cuyos padres están desaparecidos, muertos o son extranjeros, pueden no tener nacionalidad. La salvaguardia no alcanza a los nacidos en países de acogida.",
+   "reform": "El 4 de noviembre de 2026, en Ginebra, la ministra de Asuntos Sociales dijo que una propuesta para que las madres transmitan la nacionalidad bajo ciertas condiciones esperaba aprobación.",
+   "a": [
+    {
+     "r": "Reunieron a más de 100 actores, incluidas comunidades afectadas, en la Universidad de Damasco el 30 de marzo de 2026 para debatir la reforma."
+    },
+    {
+     "r": "Informe jurídico (sept. 2026) que propone la transmisión automática y regularizar a los niños nacidos antes de la reforma."
+    }
+   ],
+   "un": [
+    "El Gobierno indicó que un estudio había examinado la posibilidad de que las sirias transmitan su nacionalidad a sus hijos.",
+    "Un experto pidió a Siria aclarar las normas sobre la transmisión de la nacionalidad de las sirias a sus hijos."
+   ]
+  },
+  "saudi-arabia": {
+   "name": "Arabia Saudí",
+   "rule": "Una madre saudí transmite su nacionalidad, sea cual sea el lugar de nacimiento, solo si el padre es desconocido o apátrida. Un hijo nacido en Arabia Saudí de madre saudí y padre extranjero puede pedir la naturalización en el año siguiente a su mayoría de edad si es residente permanente, no tiene condenas graves y habla árabe con fluidez.",
+   "risk": "Los niños esperan hasta la mayoría de edad una decisión discrecional.",
+   "un": [
+    "Una experta señaló que los hijos de saudíes casadas con extranjeros no obtienen automáticamente la nacionalidad saudí y preguntó si se modificará la ley.",
+    "La delegación indicó que los hijos de madre saudí y padre apátrida reciben la nacionalidad saudí."
+   ]
+  },
+  "uae": {
+   "name": "Emiratos Árabes Unidos",
+   "rule": "Los hijos de padre desconocido, apátrida o sin filiación establecida adquieren la nacionalidad al nacer por la madre. Los hijos de emiratíes casadas con extranjeros pueden solicitarla a partir de los seis años.",
+   "risk": "La solicitud es discrecional, no un derecho.",
+   "reform": "Reforma parcial en 2017.",
+   "un": [
+    "Una experta celebró la reforma de la ley de ciudadanía y preguntó si los EAU prevén modificar el artículo 17 para que los hijos de emiratíes reciban la ciudadanía al nacer."
+   ]
+  },
+  "oman": {
+   "name": "Omán",
+   "rule": "Las madres omaníes solo transmiten su nacionalidad si el padre no ha establecido la filiación, o era omaní y ahora es apátrida. El hijo de un padre extranjero solo puede pedir la naturalización si la madre es viuda, lleva cinco años divorciada o diez abandonada, tras cinco a diez años de residencia.",
+   "risk": "Las madres casadas con extranjeros siguen excluidas.",
+   "reform": "El nuevo decreto de nacionalidad de 2025 añadió vías limitadas.",
+   "a": [
+    {
+     "n": "Una defensora omaní de los derechos de las mujeres",
+     "r": "Artículo de opinión sobre los derechos de los hijos de mujeres omaníes, publicado por la GCENR (oct. 2026)."
+    }
+   ],
+   "un": [
+    "La explicación dada fue que un hijo de madre omaní y padre extranjero tendría dos nacionalidades, algo que Omán no permite.",
+    "El mismo punto volvió a surgir: Omán no reconoce la doble nacionalidad y las omaníes casadas con extranjeros no pueden transmitir su nacionalidad a sus hijos."
+   ]
+  },
+  "togo": {
+   "name": "Togo",
+   "rule": "Las madres togolesas solo transmiten su nacionalidad si el padre es apátrida o de nacionalidad desconocida.",
+   "risk": "No cubre a los hijos de padres extranjeros que no pueden o no quieren transmitir su nacionalidad. ACNUR señala que la disposición contradice la Constitución de 2024.",
+   "un": [
+    "Representantes de la sociedad civil instaron a Togo a armonizar el Código del Niño, el Código de Nacionalidad y la Constitución."
+   ]
+  },
+  "burundi": {
+   "name": "Burundi",
+   "rule": "Las madres solo transmiten su nacionalidad a un hijo nacido fuera del matrimonio cuyo padre es desconocido o lo ha repudiado. Las madres naturalizadas tienen más límites.",
+   "risk": "Quedan expuestos los hijos de madres casadas con extranjeros o refugiados.",
+   "reform": "La Constitución de 2018 garantiza la igualdad, pero la ley de nacionalidad de 2000 no se ha reformado.",
+   "oth": "ACNUR también lo incluye por discriminación a las madres naturalizadas.",
+   "un": [
+    "Los expertos citaron informes según los cuales disposiciones de la ley de nacionalidad aumentan el riesgo de que los niños, en particular los de madres burundesas, queden sin nacionalidad."
+   ]
+  },
+  "eswatini": {
+   "name": "Esuatini",
+   "rule": "Las madres suazis solo transmiten su nacionalidad a un hijo nacido fuera del matrimonio al que el padre no haya reconocido según el derecho consuetudinario.",
+   "risk": "Se describe a Esuatini como el único país de África austral donde las mujeres aún no pueden transmitir su nacionalidad a sus hijos.",
+   "reform": "Se comprometió a reformar en 2019 y lo reafirmó en la cumbre de Ginebra de 2023; aún no hay ley.",
+   "a": [
+    {
+     "r": "Demanda presentada en 2023 en nombre de niños nacidos en Esuatini de padre extranjero, que pide interpretar la ley sin discriminación de género."
+    }
+   ]
+  },
+  "brunei": {
+   "name": "Brunéi",
+   "rule": "Los hijos de madres bruneanas solo obtienen la nacionalidad mediante una solicitud discrecional. Los de padres bruneanos la adquieren automáticamente si se registra el nacimiento en seis meses.",
+   "risk": "Una denegación o un retraso dejan al niño sin nacionalidad si el padre no puede transmitir la suya."
+  },
+  "iran": {
+   "name": "Irán",
+   "rule": "Los hijos de iraníes casadas con extranjeros pueden recibir la nacionalidad si la madre la solicita antes de que cumplan 18 años; los adultos pueden pedirla ellos mismos. La concesión es discrecional y exige control de seguridad.",
+   "risk": "Muchos de estos niños tienen padre afgano; ACNUR informó de unos 75 000 niños con derecho a solicitarla según la ley de 2019.",
+   "reform": "Reforma parcial en 2019 tras más de una década de activismo; un proyecto restrictivo de 2024 se retiró en enero de 2025.",
+   "a": [
+    {
+     "n": "Activistas iraníes por los derechos de las mujeres y de las personas refugiadas",
+     "r": "Hicieron campaña durante más de una década antes de la reforma de 2019."
+    }
+   ],
+   "practice": "Las solicitudes pasan por un control de seguridad del padre. Los primeros certificados de nacimiento y documentos de identidad con la ley de 2019 se expidieron a finales de 2020.",
+   "scale": "Según el Gobierno, unos 75 000 niños podían solicitarla con la ley de 2019."
+  },
+  "sudan": {
+   "name": "Sudán",
+   "rule": "Las madres sudanesas pueden transmitir su nacionalidad mediante solicitud; el reglamento exige el permiso del padre mientras dure el matrimonio.",
+   "risk": "La guerra y el desplazamiento dificultan obtener el permiso y los documentos del padre.",
+   "reform": "La Carta Constitucional de 2019 reconoce un derecho inalienable a la nacionalidad a toda persona nacida de madre o padre sudanés; la ley y el reglamento no se han adaptado."
+  },
+  "nepal": {
+   "name": "Nepal",
+   "rule": "Los hijos de nepalíes casadas con extranjeros solo obtienen la ciudadanía por naturalización. Un niño nacido en Nepal de madre nepalí y padre desconocido puede obtenerla por filiación, algo muy difícil en la práctica.",
+   "risk": "Los funcionarios suelen exigir documentos del padre que las madres solas no pueden aportar.",
+   "reform": "Una enmienda de septiembre de 2025 facilitó la autodeclaración cuando no se puede identificar o localizar al padre.",
+   "a": [
+    {
+     "r": "Fundada por Deepti Gurung tras años luchando por la ciudadanía de sus hijas; hoy es un movimiento nacional."
+    },
+    {
+     "r": "Llevó casos individuales y trabajó con el Parlamento. Neha Gurung, que obtuvo su ciudadanía en 2017, se unió como abogada."
+    }
+   ],
+   "practice": "Madres solas denuncian que los funcionarios piden documentos del padre antes de tramitar la ciudadanía del hijo, lo que puede bloquear la solicitud.",
+   "scale": "El FWLD estimó que más de un millón de personas podrían beneficiarse de las reformas de ciudadanía.",
+   "un": [
+    "Las expertas plantearon el derecho de las nepalíes a transmitir la ciudadanía a sus cónyuges e hijos."
+   ]
+  },
+  "bahamas": {
+   "name": "Bahamas",
+   "rule": "Un hijo nacido en el extranjero de madre bahameña y esposo extranjero solo puede solicitar la nacionalidad entre los 18 y 21 años y si no tiene otra. Un hijo nacido fuera del matrimonio en el extranjero solo la recibe de la madre si ella nació en Bahamas.",
+   "risk": "Los nacidos en el extranjero pueden ser apátridas hasta la edad adulta.",
+   "reform": "Los referendos de 2002 y 2016 fracasaron. Un fallo del Consejo Privado (2023) y una enmienda a la Ley de Pasaportes (2024) trajeron un cambio parcial.",
+   "a": [
+    {
+     "n": "Cinco demandantes nacidos en Bahamas (Rolle y otros)",
+     "r": "Llevaron su caso al Consejo Privado, que confirmó en 2023 que nacer en Bahamas de progenitor bahameño da la ciudadanía sea cual sea el estado civil de los padres."
+    }
+   ],
+   "oth": "Una bahameña solo transmite su nacionalidad a un hijo adoptado si adopta sola.",
+   "un": [
+    "Representantes de la sociedad civil mencionaron el fracaso del referéndum de 2016, que habría incorporado la igualdad entre mujeres y hombres en la Constitución."
+   ]
+  },
+  "barbados": {
+   "name": "Barbados",
+   "rule": "Las madres barbadenses no pueden transmitir su nacionalidad a hijos nacidos en el extranjero; los padres sí. Los nacidos en Barbados la adquieren al nacer.",
+   "risk": "El riesgo se concentra en los hijos nacidos en el extranjero de madres barbadenses.",
+   "oth": "ACNUR también la incluye por desigualdad en la transmisión a hijos adoptados.",
+   "un": [
+    "Barbados aceptó dos recomendaciones, de Ecuador y Eslovaquia, para que las madres barbadenses puedan transmitir su nacionalidad a los hijos nacidos en el extranjero. En 2023 la ley seguía sin cambios."
+   ]
+  },
+  "kiribati": {
+   "name": "Kiribati",
+   "rule": "Los nacidos en Kiribati son nacionales salvo que adquieran otra nacionalidad al nacer. La discriminación persiste para los nacidos en el extranjero y para las mujeres naturalizadas, que no pueden transmitir la nacionalidad como los hombres naturalizados.",
+   "risk": "Los más expuestos son los nacidos en el extranjero y los hijos de madres naturalizadas.",
+   "reform": "El Gobierno reafirmó su compromiso de reforma en la cumbre de Ginebra de 2023.",
+   "oth": "Una mujer solo transmite su nacionalidad a un hijo adoptado si adopta sola; las mujeres naturalizadas no la transmiten.",
+   "un": [
+    "La delegación indicó que se estaba revisando la ley para que las mujeres de Kiribati puedan transmitir su nacionalidad a sus hijos y cónyuges."
+   ]
+  },
+  "iraq": {
+   "name": "Irak",
+   "rule": "La ley se contradice. El artículo 3 dice que el hijo de padre o madre iraquí es iraquí. El artículo 4 establece que un hijo nacido en el extranjero de madre iraquí y padre desconocido o apátrida solo puede pedir la naturalización en el año siguiente a su mayoría de edad.",
+   "risk": "Los más expuestos son los nacidos en el extranjero durante el desplazamiento.",
+   "reform": "El Gobierno reafirmó su compromiso con la plena igualdad en la cumbre de Ginebra de 2023.",
+   "obn": "La reserva original de Irak también abarcaba el artículo 9; la lista actual de la ONU ya no la incluye.",
+   "un": [
+    "La delegación afirmó que, tras una reforma legal, tanto las madres como los padres pueden transmitir la nacionalidad. Compárese con la norma indicada arriba para los hijos nacidos en el extranjero."
+   ]
+  },
+  "mauritania": {
+   "name": "Mauritania",
+   "rule": "Los nacidos en Mauritania de madre mauritana y padre extranjero son nacionales. Los nacidos en el extranjero solo pueden optar por la nacionalidad el año anterior a su mayoría de edad. La madre la transmite automáticamente si el padre es desconocido o apátrida.",
+   "risk": "Los nacidos en el extranjero esperan hasta la adolescencia.",
+   "un": [
+    "Una experta señaló que las madres mauritanas no pueden transmitir su nacionalidad a sus hijos al nacer y preguntó si se modificará el Código de Nacionalidad."
+   ]
+  },
+  "malaysia": {
+   "name": "Malasia",
+   "rule": "Hoy, los hijos nacidos en el extranjero de madre malasia y padre extranjero deben pasar por un registro discrecional; los padres malasios la transmiten automáticamente.",
+   "risk": "Las familias pueden necesitar pasaportes y visados extranjeros para que sus hijos vivan en Malasia. Unas 7000 solicitudes atrasadas correspondían a estos niños; en septiembre de 2026 quedaban unos cientos sin resolver.",
+   "reform": "El Parlamento aprobó la enmienda a finales de 2024; sanción real en marzo de 2025. A 17 de noviembre de 2026 no estaba en vigor y no se aplicará a los nacidos antes. Un acuerdo de 2025 permite a esos niños solicitarla según el artículo 15(2).",
+   "a": [
+    {
+     "n": "Family Frontiers y seis madres",
+     "r": "Demandaron al Gobierno en 2020 y ganaron ante el Tribunal Superior en 2021; su red de madres afectadas habló en la cumbre de Ginebra de 2023. Ahora abogan por los hijos que ya son adultos."
+    }
+   ],
+   "practice": "Según Family Frontiers, por la vía discrecional el Ministerio del Interior aprobó 142 de más de 4000 solicitudes entre 2013 y 2018.",
+   "scale": "Unas 7000 solicitudes atrasadas correspondían a hijos nacidos en el extranjero de madres malasias.",
+   "un": [
+    "Una experta afirmó que las leyes de nacionalidad discriminatorias siguen socavando la igualdad de las mujeres.",
+    "La delegación indicó que la Constitución Federal se reformó en 2025 para conceder la ciudadanía a los hijos nacidos en el extranjero de madres malasias."
+   ]
+  },
+  "botswana": {
+   "name": "Botsuana",
+   "rule": "Los tribunales anularon la norma que impedía a los hijos recibir la nacionalidad de su madre.",
+   "a": [
+    {
+     "r": "Jurista de Botsuana que impugnó la Ley de Ciudadanía de 1984 en nombre de sus propios hijos y ganó."
+    }
+   ]
+  },
+  "sri-lanka": {
+   "name": "Sri Lanka"
+  },
+  "egypt": {
+   "name": "Egipto",
+   "rule": "La reforma de 2004 añadió «o de madre» a la filiación. Los nacidos antes de 2004 debían presentar una solicitud, que según HRW el Ministerio del Interior rechazaba con frecuencia.",
+   "reform": "Quedaron vacíos: los hijos de padres palestinos fueron excluidos durante mucho tiempo, y el Estado ha retirado la nacionalidad a algunas personas.",
+   "a": [
+    {
+     "n": "Organizaciones egipcias de derechos humanos y de la infancia",
+     "r": "Impulsaron una campaña ciudadana con protestas, trabajo con medios y argumentos constitucionales."
+    }
+   ]
+  },
+  "algeria": {
+   "name": "Argelia",
+   "rule": "El artículo 6 dice ahora: es argelino el hijo nacido de padre argelino o de madre argelina. Reforma adoptada el mismo día que la del Código de Familia."
+  },
+  "indonesia": {
+   "name": "Indonesia",
+   "rule": "Los hijos de madres indonesias pasaron a ser ciudadanos, con doble nacionalidad limitada hasta los 18 años.",
+   "a": [
+    {
+     "r": "Alianzas de mujeres en matrimonios mixtos (APAB, fundada en 2002) presionaron por la ley de 2006."
+    }
+   ]
+  },
+  "morocco": {
+   "name": "Marruecos",
+   "rule": "Las marroquíes obtuvieron el derecho a transmitir su nacionalidad a sus hijos, tras la reforma del Código de Familia de 2004.",
+   "a": [
+    {
+     "n": "ADFM y una red de 33 asociaciones",
+     "r": "La Asociación Democrática de Mujeres de Marruecos lideró la incidencia; 33 organizaciones enviaron un memorando en noviembre de 2006."
+    }
+   ]
+  },
+  "bangladesh": {
+   "name": "Bangladés"
+  },
+  "zimbabwe": {
+   "name": "Zimbabue"
+  },
+  "kenya": {
+   "name": "Kenia",
+   "rule": "Ciudadanía por filiación de cualquiera de los progenitores, con efecto retroactivo.",
+   "a": [
+    {
+     "n": "FIDA Kenya y el movimiento de mujeres",
+     "r": "Trabajaron en la revisión constitucional para asegurar la igualdad."
+    }
+   ]
+  },
+  "tunisia": {
+   "name": "Túnez"
+  },
+  "yemen": {
+   "name": "Yemen",
+   "reform": "Igualdad para las madres nacionales de nacimiento; la ley guarda silencio sobre las madres naturalizadas.",
+   "oth": "La ley no regula a las madres naturalizadas; un padre naturalizado transmite la nacionalidad si los hijos viven con él en Yemen."
+  },
+  "senegal": {
+   "name": "Senegal",
+   "rule": "Las mujeres transmiten su nacionalidad a hijos y cónyuges en las mismas condiciones que los hombres.",
+   "a": [
+    {
+     "n": "Aminata Touré (entonces ministra de Justicia)",
+     "r": "Presentó el proyecto de ley de 2013 como ministra de Justicia."
+    }
+   ]
+  },
+  "suriname": {
+   "name": "Surinam"
+  },
+  "madagascar": {
+   "name": "Madagascar",
+   "rule": "Las madres transmiten su nacionalidad a sus hijos biológicos en igualdad; la adopción sigue siendo desigual.",
+   "a": [
+    {
+     "r": "Desde 2011 lideró una coalición de organizaciones y familias afectadas, con Equal Rights Trust, ACNUR y la GCENR."
+    }
+   ],
+   "oth": "Solo el padre puede transmitir la nacionalidad a un hijo adoptado."
+  },
+  "sierra-leone": {
+   "name": "Sierra Leona",
+   "rule": "Las madres pueden transmitir la nacionalidad a hijos nacidos en el extranjero, algo antes reservado a los padres."
+  },
+  "liberia": {
+   "name": "Liberia",
+   "rule": "Las madres liberianas pueden transmitir la ciudadanía a hijos nacidos en el extranjero; se permite la doble nacionalidad.",
+   "a": [
+    {
+     "n": "ALCOD y la diáspora liberiana",
+     "r": "La Conferencia de Todos los Liberianos sobre la Doble Ciudadanía y grupos de mujeres hicieron campaña durante años."
+    }
+   ]
+  },
+  "pakistan": {
+   "name": "Pakistán",
+   "rule": "La ley de 2026 confirma que la reforma igualitaria de 2000 se aplica con carácter retroactivo, también a quienes nacieron antes de 2000.",
+   "a": [
+    {
+     "n": "Imkaan Welfare Organisation y SDCC-Asia Pacífico",
+     "r": "Abogaron por la retroactividad junto con GAtES, ACNUR, ONU Mujeres y la GCENR."
+    }
+   ]
+  },
+  "mauritius": {
+   "name": "Mauricio",
+   "oth": "Una mujer solo transmite su nacionalidad a un hijo adoptado si adopta sola; en la adopción conjunta, solo el padre puede."
+  },
+  "dominican-republic": {
+   "name": "República Dominicana",
+   "oth": "Una madre naturalizada solo transmite la nacionalidad si el padre no reconoció al hijo o si ella tiene la custodia; un padre naturalizado solo debe reconocer la paternidad."
+  }
+ }
+}
